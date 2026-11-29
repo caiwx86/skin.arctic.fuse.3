@@ -2300,13 +2300,14 @@
                         <param name="affix">$PARAM[affix]</param>
                     </include>
                     <include content="Object_SelectBox" condition="$PARAM[selected]">
+                        <visible>!String.IsEmpty($PARAM[listitem].$PARAM[main_artwork])</visible>
                         <param name="affix">$PARAM[affix]</param>
                         <param name="indicator">$PARAM[indicator]</param>
                         <param name="focusbounce">true</param>
                     </include>
                 </control>
 
-            </control>
+            
                 <!-- Poster title underneath the artwork -->
                 <control type="label">
                     <top>$PARAM[item_h]</top>
@@ -2319,7 +2320,8 @@
                     <textcolor>main_fg_70</textcolor>
                     <label>$INFO[$PARAM[listitem].Label]</label>
                     <visible>![$PARAM[detailed]]</visible>
-                </control></definition>
+                </control>
+</control></definition>
     </include>
 
     <!-- Flyer: a detailed poster with labels over the artwork -->
