@@ -10,7 +10,7 @@
 			<animation type="WindowOpen">
 				<effect type="fade" start="0" end="100" delay="0" time="200"/>
 			</animation>
-			<top>530</top>
+			<top>486</top>
 			<width>2000</width>
 			<height>600</height>
 			<control type="image">
