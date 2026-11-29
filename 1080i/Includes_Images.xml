@@ -227,10 +227,10 @@
     </variable>
 
     <variable name="Image_Furniture_HDRType">
-        <value condition="String.IsEqual(ListItem.HdrType,dolbyvision) + String.StartsWith(ListItem.DvProfile,7.) + String.Contains(ListItem.DvProfile,FEL)">resource://resource.images.mediaflags.signde/color/hdr/dolbyvision_fel.png</value>
-        <value condition="String.IsEqual(ListItem.HdrType,dolbyvision) + String.StartsWith(ListItem.DvProfile,7.) + String.Contains(ListItem.DvProfile,MEL)">resource://resource.images.mediaflags.signde/color/hdr/dolbyvision_mel.png</value>
-        <value condition="String.IsEqual(ListItem.HdrType,dolbyvision) | String.Contains(ListItem.FileNameAndPath,Dolby Vision) | String.Contains(ListItem.FileNameAndPath,DolbyVision) | String.Contains(ListItem.FileNameAndPath,DOVI) | String.Contains(ListItem.FileNameAndPath,DoVi) | String.Contains(ListItem.FileNameAndPath,.DV.) | String.Contains(ListItem.FileNameAndPath, DV ) | String.Contains(ListItem.FileNameAndPath,-DV) | String.Contains(ListItem.FileNameAndPath,_DV)">resource://resource.images.mediaflags.signde/color/hdr/dolbyvision.png</value>
-        <value condition="String.IsEqual(ListItem.HdrType,hdr10) + [String.Contains(ListItem.FileNameAndPath,hdr10plus) | String.Contains(ListItem.FileNameAndPath,HDR10Plus) | String.Contains(ListItem.FileNameAndPath,HDR10PLUS) | String.Contains(ListItem.FileNameAndPath,HDR10P)]">resource://resource.images.mediaflags.signde/color/hdr/hdr10plus.png</value>
+        <value condition="String.IsEqual(ListItem.HdrType,dolbyvision) + String.StartsWith(ListItem.DvProfile,7.) + String.Contains(ListItem.DvProfile,FEL)">special://skin/extras/icons/dolbyvision2.png</value>
+        <value condition="String.IsEqual(ListItem.HdrType,dolbyvision) + String.StartsWith(ListItem.DvProfile,7.) + String.Contains(ListItem.DvProfile,MEL)">special://skin/extras/icons/dolbyvision.png</value>
+        <value condition="String.IsEqual(ListItem.HdrType,dolbyvision) | String.Contains(ListItem.FileNameAndPath,Dolby Vision) | String.Contains(ListItem.FileNameAndPath,DolbyVision) | String.Contains(ListItem.FileNameAndPath,DOVI) | String.Contains(ListItem.FileNameAndPath,DoVi) | String.Contains(ListItem.FileNameAndPath,.DV.) | String.Contains(ListItem.FileNameAndPath, DV ) | String.Contains(ListItem.FileNameAndPath,-DV) | String.Contains(ListItem.FileNameAndPath,_DV)">special://skin/extras/icons/dolbyvision.png</value>
+        <value condition="String.IsEqual(ListItem.HdrType,hdr10) + [String.Contains(ListItem.FileNameAndPath,hdr10plus) | String.Contains(ListItem.FileNameAndPath,HDR10Plus) | String.Contains(ListItem.FileNameAndPath,HDR10PLUS) | String.Contains(ListItem.FileNameAndPath,HDR10P)]">special://skin/extras/icons/hdr100.png</value>
         <value>$INFO[ListItem.HdrType,resource://resource.images.mediaflags.signde/color/hdr/,.png]</value>
     </variable>
 
@@ -904,12 +904,14 @@
 
     <!-- Playback flags describe the source even when VS10 converts the output. -->
     <variable name="Image_OSD_SourceHDRType">
-        <value condition="String.Contains(Player.Process(video.source.hdr.type),Dolby Vision) + String.Contains(Player.Process(video.dovi.el.type),full)">resource://resource.images.mediaflags.signde/color/hdr/dolbyvision_fel.png</value>
-        <value condition="String.Contains(Player.Process(video.source.hdr.type),Dolby Vision) + String.Contains(Player.Process(video.dovi.el.type),minimum)">resource://resource.images.mediaflags.signde/color/hdr/dolbyvision_mel.png</value>
-        <value condition="String.Contains(Player.Process(video.source.hdr.type),Dolby Vision)">resource://resource.images.mediaflags.signde/color/hdr/dolbyvision.png</value>
-        <value condition="String.Contains(Player.Process(video.source.hdr.type),HDR10) + !String.IsEqual(Player.Process(video.source.hdr.type),HDR10)">resource://resource.images.mediaflags.signde/color/hdr/hdr10plus.png</value>
-        <value condition="String.IsEqual(Player.Process(video.source.hdr.type),HDR10)">resource://resource.images.mediaflags.signde/color/hdr/hdr10.png</value>
-        <value condition="String.IsEqual(Player.Process(video.source.hdr.type),HLG)">resource://resource.images.mediaflags.signde/color/hdr/hlg.png</value>
-    </variable>
+        <value condition="String.Contains(Player.Process(video.source.hdr.type),Dolby Vision) + String.Contains(Player.Process(video.dovi.el.type),full)">special://skin/extras/icons/dolbyvision2.png</value>
+        <value condition="String.Contains(Player.Process(video.source.hdr.type),Dolby Vision) + String.Contains(Player.Process(video.dovi.el.type),minimum)">special://skin/extras/icons/dolbyvision.png</value>
+        <value condition="String.Contains(Player.Process(video.source.hdr.type),Dolby Vision)">special://skin/extras/icons/dolbyvision.png</value>
+        <value condition="String.Contains(Player.Process(video.source.hdr.type),HDR10) + !String.IsEqual(Player.Process(video.source.hdr.type),HDR10)">special://skin/extras/icons/hdr100.png</value>
+        <value condition="String.IsEqual(Player.Process(video.source.hdr.type),HDR10)">special://skin/extras/icons/hdr10.png</value>
+        <value condition="String.IsEqual(Player.Process(video.source.hdr.type),HLG)">special://skin/extras/icons/hdr100.png</value>
+            <value condition="String.IsEqual(Player.Process(video.source.hdr.type),SDR)">special://skin/extras/icons/sdr.png</value>
+        <value>special://skin/extras/icons/sdr.png</value>
+</variable>
 
 </includes>
