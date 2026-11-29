@@ -134,7 +134,13 @@
                 <param name="font_regular">$PARAM[font_regular]</param>
                 <param name="font_light">$PARAM[font_light]</param>
                 <param name="style_light">$PARAM[style_light]</param>
-            </include>
+            
+            <font>
+                <name>font23_narrow</name>
+                <filename>Inter-Regular.ttf</filename>
+                <size>21</size>
+            </font>
+</include>
 
             <!-- Title fonts -->
             <font>
