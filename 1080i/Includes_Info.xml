@@ -579,14 +579,21 @@
                     <height>info_title_logo_h</height>
                     <aspectratio align="left" aligny="center">keep</aspectratio>
                     <fadetime>0</fadetime>
-                    <texture background="true">$INFO[$PARAM[croplogo]]</texture>
+                    <texture>$INFO[$PARAM[croplogo]]</texture>
                     <visible>[!String.IsEmpty($PARAM[croplogo]) + $EXP[Exp_TMDbHelper_IsCrop]]</visible>
                 </control>
                 <control type="image">
                     <height>info_title_logo_h</height>
                     <aspectratio align="left" aligny="center">keep</aspectratio>
                     <fadetime>0</fadetime>
-                    <texture background="true">$INFO[$PARAM[container]$PARAM[listitem].Art(clearlogo)]</texture>
+                    <texture>$INFO[Window(Home).Property(TMDbHelper.Player.clearlogo)]</texture>
+                    <visible>!String.IsEmpty(Window(Home).Property(TMDbHelper.Player.clearlogo))</visible>
+                </control>
+                <control type="image">
+                    <height>info_title_logo_h</height>
+                    <aspectratio align="left" aligny="center">keep</aspectratio>
+                    <fadetime>0</fadetime>
+                    <texture>$INFO[$PARAM[container]$PARAM[listitem].Art(clearlogo)]</texture>
                     <visible>![!String.IsEmpty($PARAM[croplogo]) + $EXP[Exp_TMDbHelper_IsCrop]]</visible>
                     <visible>!String.IsEmpty($PARAM[container]$PARAM[listitem].Art(clearlogo))</visible>
                 </control>
@@ -594,7 +601,7 @@
                     <height>info_title_logo_h</height>
                     <aspectratio align="left" aligny="center">keep</aspectratio>
                     <fadetime>0</fadetime>
-                    <texture background="true">$INFO[$PARAM[container]$PARAM[listitem].Art(tvshow.clearlogo)]</texture>
+                    <texture>$INFO[$PARAM[container]$PARAM[listitem].Art(tvshow.clearlogo)]</texture>
                     <visible>![!String.IsEmpty($PARAM[croplogo]) + $EXP[Exp_TMDbHelper_IsCrop]]</visible>
                     <visible>String.IsEmpty($PARAM[container]$PARAM[listitem].Art(clearlogo))</visible>
                     <visible>!String.IsEmpty($PARAM[container]$PARAM[listitem].Art(tvshow.clearlogo))</visible>
@@ -603,7 +610,7 @@
                     <height>info_title_logo_h</height>
                     <aspectratio align="left" aligny="center">keep</aspectratio>
                     <fadetime>0</fadetime>
-                    <texture background="true">$INFO[$PARAM[container]$PARAM[listitem].Art(artist.clearlogo)]</texture>
+                    <texture>$INFO[$PARAM[container]$PARAM[listitem].Art(artist.clearlogo)]</texture>
                     <visible>![!String.IsEmpty($PARAM[croplogo]) + $EXP[Exp_TMDbHelper_IsCrop]]</visible>
                     <visible>String.IsEmpty($PARAM[container]$PARAM[listitem].Art(clearlogo))</visible>
                     <visible>String.IsEmpty($PARAM[container]$PARAM[listitem].Art(tvshow.clearlogo))</visible>
@@ -865,12 +872,13 @@
                     </include>
                     <include content="Info_Line_Label">
                         <param name="colordiffuse">$PARAM[colordiffuse]</param>
-                        <param name="label">$INFO[$PARAM[container]$PARAM[listitem].Duration(h),, $LOCALIZE[31074] ]$INFO[$PARAM[container]$PARAM[listitem].Duration(m),, $LOCALIZE[31073]]</param>
+                        <param name="label">$INFO[$PARAM[container]$PARAM[listitem].Duration(h),,小时]$INFO[$PARAM[container]$PARAM[listitem].Duration(m),,分钟]</param>
+                        <param name="font">font_infotag_bold_cjk</param>
                         <param name="visible">!String.IsEmpty($PARAM[container]$PARAM[listitem].Duration) + !Integer.IsEqual($PARAM[container]$PARAM[listitem].Duration(h),0) + [String.IsEqual($PARAM[container]$PARAM[listitem].DBType,movie) | String.IsEqual($PARAM[container]$PARAM[listitem].DBType,tvshow) | String.IsEqual($PARAM[container]$PARAM[listitem].DBType,episode) | String.IsEqual($PARAM[container]$PARAM[listitem].DBType,season) | $PARAM[override]]</param>
                     </include>
                     <include content="Info_Line_Label">
                         <param name="colordiffuse">$PARAM[colordiffuse]</param>
-                        <param name="label">$INFO[$PARAM[container]$PARAM[listitem].Duration(m),, $LOCALIZE[31073]]</param>
+                        <param name="label">$INFO[$PARAM[container]$PARAM[listitem].Duration(m),,分钟]</param>
                         <param name="visible">!String.IsEmpty($PARAM[container]$PARAM[listitem].Duration) + Integer.IsEqual($PARAM[container]$PARAM[listitem].Duration(h),0) + [String.IsEqual($PARAM[container]$PARAM[listitem].DBType,movie) | String.IsEqual($PARAM[container]$PARAM[listitem].DBType,tvshow) | String.IsEqual($PARAM[container]$PARAM[listitem].DBType,episode) | String.IsEqual($PARAM[container]$PARAM[listitem].DBType,season) | $PARAM[override]]</param>
                     </include>
 
@@ -945,14 +953,15 @@
                 <param name="colordiffuse">$PARAM[colordiffuse]</param>
                 <param name="divider_visible">!Skin.HasSetting(Footer.EnableCodecs) | [!Skin.HasSetting(InfoTags.DisableStarRating) + [!String.IsEmpty($PARAM[container]$PARAM[listitem].Rating) | !String.IsEmpty($PARAM[container]$PARAM[listitem].UserRating)]] | !String.IsEmpty($PARAM[container]$PARAM[listitem].Premiered) | !String.IsEmpty($PARAM[container]$PARAM[listitem].MPAA)</param>
                 <param name="font">$PARAM[font]</param>
-                <param name="label">$INFO[$PARAM[container]$PARAM[listitem].Duration(h),, $LOCALIZE[31074] ]$INFO[$PARAM[container]$PARAM[listitem].Duration(m),, $LOCALIZE[31073]]</param>
+                <param name="label">$INFO[$PARAM[container]$PARAM[listitem].Duration(h),,小时]$INFO[$PARAM[container]$PARAM[listitem].Duration(m),,分钟]</param>
+                        <param name="font">font_infotag_bold_cjk</param>
                 <param name="visible">!String.IsEmpty($PARAM[container]$PARAM[listitem].Duration) + !Integer.IsEqual($PARAM[container]$PARAM[listitem].Duration(h),0) + [String.IsEqual($PARAM[container]$PARAM[listitem].DBType,movie) | String.IsEqual($PARAM[container]$PARAM[listitem].DBType,tvshow) | String.IsEqual($PARAM[container]$PARAM[listitem].DBType,episode) | String.IsEqual($PARAM[container]$PARAM[listitem].DBType,season) | String.IsEqual($PARAM[container]$PARAM[listitem].DBType,video) | $PARAM[override]]</param>
             </include>
             <include content="$PARAM[item]">
                 <param name="colordiffuse">$PARAM[colordiffuse]</param>
                 <param name="divider_visible">!Skin.HasSetting(Footer.EnableCodecs) | [!Skin.HasSetting(InfoTags.DisableStarRating) + [!String.IsEmpty($PARAM[container]$PARAM[listitem].Rating) | !String.IsEmpty($PARAM[container]$PARAM[listitem].UserRating)]] | !String.IsEmpty($PARAM[container]$PARAM[listitem].Premiered) | !String.IsEmpty($PARAM[container]$PARAM[listitem].MPAA)</param>
                 <param name="font">$PARAM[font]</param>
-                <param name="label">$INFO[$PARAM[container]$PARAM[listitem].Duration(m),, $LOCALIZE[31073]]</param>
+                <param name="label">$INFO[$PARAM[container]$PARAM[listitem].Duration(m),,分钟]</param>
                 <param name="visible">!String.IsEmpty($PARAM[container]$PARAM[listitem].Duration) + Integer.IsEqual($PARAM[container]$PARAM[listitem].Duration(h),0) + [String.IsEqual($PARAM[container]$PARAM[listitem].DBType,movie) | String.IsEqual($PARAM[container]$PARAM[listitem].DBType,tvshow) | String.IsEqual($PARAM[container]$PARAM[listitem].DBType,episode) | String.IsEqual($PARAM[container]$PARAM[listitem].DBType,season) | String.IsEqual($PARAM[container]$PARAM[listitem].DBType,video) | $PARAM[override]]</param>
             </include>
         </definition>
@@ -1103,7 +1112,7 @@
             </include>
             <include content="Info_Line_Pill_Text">
                 <param name="colordiffuse">$PARAM[colordiffuse]</param>
-                <param name="label">Full HD</param>
+                <param name="label">FHD</param>
                 <param name="visible">$PARAM[visible] + Skin.HasSetting(InfoBar.TwoRow) + !$PARAM[is_8k] + !$PARAM[is_4k] + $PARAM[is_fd]</param>
                 <param name="width">auto</param>
             </include>
@@ -1165,7 +1174,7 @@
             <include content="Info_Line_Pill_Text">
                 <param name="colordiffuse">$PARAM[colordiffuse]</param>
                 <param name="label">SDR</param>
-                <param name="visible">$PARAM[visible] + [String.IsEmpty($PARAM[container]$PARAM[listitem].HdrType) + [[!String.IsEmpty($PARAM[container]$PARAM[listitem].VideoResolution)] | [Integer.IsEqual($PARAM[container]$PARAM[listitem].VideoResolution,720)] | [Integer.IsGreater($PARAM[container]$PARAM[listitem].VideoResolution,720)] | Integer.IsGreater($PARAM[container]$PARAM[listitem].VideoResolution,1080) | Integer.IsEqual($PARAM[container]$PARAM[listitem].VideoResolution,4K)]]</param>
+                <param name="visible">false</param>
                 <param name="width">auto</param>
             </include>
             <include content="Info_Line_Pill_Text">
