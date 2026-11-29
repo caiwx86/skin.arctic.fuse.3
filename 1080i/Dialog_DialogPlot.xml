@@ -797,11 +797,11 @@
 
                 <!-- Hidden Images to Test Availability -->
                 <control type="image" id="$PARAM[poster_id]">
-                    <texture background="true" colordiffuse="00ffffff">$PARAM[poster_icon]</texture>
+                    <texture colordiffuse="00ffffff">$PARAM[poster_icon]</texture>
                     <visible>$PARAM[hidden_icon]</visible>
                 </control>
                 <control type="image" id="$PARAM[square_id]">
-                    <texture background="true" colordiffuse="00ffffff">$PARAM[square_icon]</texture>
+                    <texture colordiffuse="00ffffff">$PARAM[square_icon]</texture>
                     <visible>$PARAM[hidden_icon]</visible>
                 </control>
 
@@ -815,7 +815,7 @@
                         <include content="Part_Box_Outline">
                             <control type="image">
                                 <aspectratio scalediffuse="false">scale</aspectratio>
-                                <texture background="true" diffuse="diffuse/poster_w480_h720.png">$PARAM[poster_icon]</texture>
+                                <texture diffuse="diffuse/poster_w480_h720.png">$PARAM[poster_icon]</texture>
                             </control>
                         </include>
                     </control>
@@ -826,7 +826,7 @@
                         <include content="Part_Box_Outline">
                             <control type="image">
                                 <aspectratio scalediffuse="false">keep</aspectratio>
-                                <texture background="true" diffuse="diffuse/square_w480_h480.png">$PARAM[square_icon]</texture>
+                                <texture diffuse="diffuse/square_w480_h480.png">$PARAM[square_icon]</texture>
                             </control>
                         </include>
                     </control>
@@ -835,7 +835,7 @@
                         <visible>String.IsEmpty(Control.GetLabel($PARAM[poster_id]))</visible>
                         <control type="image">
                             <aspectratio scalediffuse="false" aligny="center">keep</aspectratio>
-                            <texture background="true">$PARAM[c_logo_icon]</texture>
+                            <texture>$PARAM[c_logo_icon]</texture>
                         </control>
                     </control>
                 </control>

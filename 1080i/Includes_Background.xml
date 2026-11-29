@@ -65,7 +65,7 @@
             <control type="image">
                 <fadetime>$PARAM[fadetime]</fadetime>
                 <aspectratio>scale</aspectratio>
-                <texture background="true">$VAR[Image_Foreground]</texture>
+                <texture>$VAR[Image_Foreground]</texture>
                 <include>Background_FlixArt_Visibility</include>
             </control>
         </definition>
@@ -99,7 +99,7 @@
                 <height>200%</height>
                 <fadetime>$PARAM[fadetime]</fadetime>
                 <aspectratio>scale</aspectratio>
-                <texture background="true">$VAR[Image_Background,,-tiled.jpg]</texture>
+                <texture>$VAR[Image_Background,,-tiled.jpg]</texture>
             </control>
         </control>
     </include>
@@ -155,7 +155,7 @@
             <control type="image">
                 <fadetime>$PARAM[fadetime]</fadetime>
                 <aspectratio align="left">scale</aspectratio>
-                <texture background="true">$PARAM[texture]</texture>
+                <texture>$PARAM[texture]</texture>
                 <include>Background_NotVideo</include>
             </control>
         </definition>
@@ -240,7 +240,7 @@
 
     <include name="Background_SeasonalOverlay">
         <control type="image">
-            <texture background="true">special://skin/extras/backgrounds/holiday/$PARAM[file_path]</texture>
+            <texture>special://skin/extras/backgrounds/holiday/$PARAM[file_path]</texture>
             <aspectratio>stretch</aspectratio>
         </control>
     </include>

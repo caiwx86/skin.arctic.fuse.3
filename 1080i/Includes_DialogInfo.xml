@@ -134,7 +134,7 @@
                 <bottom>40</bottom>
                 <aspectratio>keep</aspectratio>
                 <fadetime>background_fadetime</fadetime>
-                <texture background="true">$PARAM[icon]</texture>
+                <texture>$PARAM[icon]</texture>
             </control>
         </definition>
     </include>
@@ -279,7 +279,7 @@
                     <width>infodialog_poster_w</width>
                     <height>infodialog_poster_w</height>
                     <centertop>infodialog_poster_w</centertop>
-                    <texture background="true">$VAR[Image_DiscArt]</texture>
+                    <texture>$VAR[Image_DiscArt]</texture>
                     <bordersize>20</bordersize>
                     <animation effect="rotate" condition="true" start="0" end="-360" loop="true" time="30000" center="auto" reversible="false">Conditional</animation>
                 </include>

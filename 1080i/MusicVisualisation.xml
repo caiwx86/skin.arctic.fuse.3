@@ -14,7 +14,7 @@
             <randomize>true</randomize>
             <fadetime>600</fadetime>
             <loop>true</loop>
-            <imagepath background="true">$VAR[Image_ArtistFanartVis]</imagepath>
+            <imagepath>$VAR[Image_ArtistFanartVis]</imagepath>
             <animation effect="fade" start="100" end="65" condition="Visualisation.Enabled">Conditional</animation>
             <animation effect="zoom" start="110" end="130" center="auto" time="10000" tween="sine" easing="inout" pulse="true" condition="Skin.HasSetting(Visualisation.AnimateSlideshow)">Conditional</animation>
             <animation effect="slide" start="-30,-30" end="30,30" time="6000" tween="sine" easing="inout" pulse="true" condition="Skin.HasSetting(Visualisation.AnimateSlideshow)">Conditional</animation>
@@ -27,7 +27,7 @@
             <fadetime>4000</fadetime>
             <pauseatend>0</pauseatend>
             <loop>true</loop>
-            <imagepath background="true">special://skin/extras/backgrounds/music_colors</imagepath>
+            <imagepath>special://skin/extras/backgrounds/music_colors</imagepath>
             <colordiffuse>9fffffff</colordiffuse>
             <visible>Skin.HasSetting(Visualisation.EnableColours)</visible>
         </control>

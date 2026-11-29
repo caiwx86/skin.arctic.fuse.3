@@ -91,7 +91,7 @@
         <definition>
             <control type="image">
                 <aspectratio>keep</aspectratio>
-                <texture background="true" colordiffuse="main_fg_90">resource://resource.images.weathericons.white/$INFO[Window(weather).Property($PARAM[day].FanartCode)].png</texture>
+                <texture colordiffuse="main_fg_90">resource://resource.images.weathericons.white/$INFO[Window(weather).Property($PARAM[day].FanartCode)].png</texture>
                 <nested />
             </control>
         </definition>

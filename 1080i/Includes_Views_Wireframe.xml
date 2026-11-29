@@ -1134,7 +1134,7 @@
         <definition>
             <control type="image">
                 <aspectratio>scale</aspectratio>
-                <texture background="true" diffuse="$PARAM[diffuse]">$VAR[Image_SimpleBackground]</texture>
+                <texture diffuse="$PARAM[diffuse]">$VAR[Image_SimpleBackground]</texture>
             </control>
         </definition>
     </include>

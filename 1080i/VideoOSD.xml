@@ -256,7 +256,7 @@
                     <top>10</top>
                     <width>400</width>
                     <height>400</height>
-                    <texture background="true">$INFO[Player.Art(discart)]</texture>
+                    <texture>$INFO[Player.Art(discart)]</texture>
                     <aspectratio aligny="bottom">keep</aspectratio>
                     <visible>Skin.HasSetting(OSD.DiscArtNoRotate)</visible>
                 </control>
@@ -265,7 +265,7 @@
                     <top>10</top>
                     <width>400</width>
                     <height>400</height>
-                    <texture background="true">$INFO[Player.Art(discart)]</texture>
+                    <texture>$INFO[Player.Art(discart)]</texture>
                     <aspectratio aligny="bottom">keep</aspectratio>
                     <animation effect="rotate" start="0" end="-360" loop="true" time="20000" center="auto" condition="Player.Playing | Player.Paused">Conditional</animation>
                     <visible>!Skin.HasSetting(OSD.DiscArtNoRotate)</visible>
@@ -301,7 +301,7 @@
                     <top>93</top>
                     <width>239</width>
                     <height>134</height>
-                    <texture background="true" diffuse="diffuse/landscape_w410_h231.png">$INFO[Player.Art(landscape)]</texture>
+                    <texture diffuse="diffuse/landscape_w410_h231.png">$INFO[Player.Art(landscape)]</texture>
                     <aspectratio>scale</aspectratio>
                 </control>
 

@@ -277,7 +277,7 @@
                     <align>right</align>
                 </control>
                 <control type="image">
-                    <texture background="true" colordiffuse="dialog_fg_90">$INFO[ListItem.Icon]</texture>
+                    <texture colordiffuse="dialog_fg_90">$INFO[ListItem.Icon]</texture>
                     <left>30</left>
                     <right>30</right>
                     <top>30</top>
@@ -406,7 +406,7 @@
                     <align>center</align>
                 </control>
                 <control type="image">
-                    <texture background="true" colordiffuse="dialog_fg_90">$INFO[ListItem.Icon]</texture>
+                    <texture colordiffuse="dialog_fg_90">$INFO[ListItem.Icon]</texture>
                     <include content="Dimension_Padding">
                         <param name="pad">50</param>
                     </include>
@@ -534,7 +534,7 @@
                     <align>left</align>
                 </control>
                 <control type="image">
-                    <texture background="true" colordiffuse="dialog_fg_90">$INFO[ListItem.Icon]</texture>
+                    <texture colordiffuse="dialog_fg_90">$INFO[ListItem.Icon]</texture>
                     <left>30</left>
                     <right>30</right>
                     <top>30</top>
@@ -673,19 +673,19 @@
                     <left>0</left>
                     <width>25%</width>
                     <colordiffuse>$INFO[ListItem.Property(color_$PARAM[p_l])]</colordiffuse>
-                    <texture background="true">$INFO[ListItem.Property(graphimagescale_$PARAM[p_l])]</texture>
+                    <texture>$INFO[ListItem.Property(graphimagescale_$PARAM[p_l])]</texture>
                 </control>
                 <control type="image">
                     <centerleft>50%</centerleft>
                     <width>25%</width>
                     <colordiffuse>$INFO[ListItem.Property(color_$PARAM[pos])]</colordiffuse>
-                    <texture background="true">$INFO[ListItem.Property(graphimagescale_$PARAM[pos])]</texture>
+                    <texture>$INFO[ListItem.Property(graphimagescale_$PARAM[pos])]</texture>
                 </control>
                 <control type="image">
                     <right>0</right>
                     <width>25%</width>
                     <colordiffuse>$INFO[ListItem.Property(color_$PARAM[p_r])]</colordiffuse>
-                    <texture background="true">$INFO[ListItem.Property(graphimagescale_$PARAM[p_r])]</texture>
+                    <texture>$INFO[ListItem.Property(graphimagescale_$PARAM[p_r])]</texture>
                 </control>
             </control>
             <control type="label">
@@ -772,7 +772,7 @@
                 <height>720</height>
                 <control type="image">
                     <aspectratio scalediffuse="false">scale</aspectratio>
-                    <texture background="true" diffuse="diffuse/landscape_w880_h720.png">$INFO[window(weather).property(map.1.area)]</texture>
+                    <texture diffuse="diffuse/landscape_w880_h720.png">$INFO[window(weather).property(map.1.area)]</texture>
                 </control>
                 <control type="list" id="9305$PARAM[mapid]">
                     <orientation>horizontal</orientation>

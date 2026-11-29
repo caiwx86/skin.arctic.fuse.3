@@ -6,7 +6,7 @@
             <control type="image">
                 <bordersize>0</bordersize>
                 <aspectratio scalediffuse="false">scale</aspectratio>
-                <texture background="true" diffuse="$PARAM[diffuse]" fallback="special://home/addons/resource.images.arctic.splash/resources/weather/ink/na.jpg">$PARAM[path]$PARAM[fanartcode].jpg</texture>
+                <texture diffuse="$PARAM[diffuse]" fallback="special://home/addons/resource.images.arctic.splash/resources/weather/ink/na.jpg">$PARAM[path]$PARAM[fanartcode].jpg</texture>
             </control>
         </definition>
     </include>
@@ -82,7 +82,7 @@
                     <width>80</width>
                     <height>80</height>
                     <aspectratio>keep</aspectratio>
-                    <texture background="true" colordiffuse="main_fg_90">resource://resource.images.weathericons.white/$INFO[ListItem.Property(fanartcode)].png</texture>
+                    <texture colordiffuse="main_fg_90">resource://resource.images.weathericons.white/$INFO[ListItem.Property(fanartcode)].png</texture>
                 </control>
 
                 <include content="Layout_Labels">

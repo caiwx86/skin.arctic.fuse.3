@@ -179,7 +179,7 @@
         <include content="View_Media_Frame">
             <param name="width">430</param>
             <control type="image">
-                <texture diffuse="diffuse/poster_w430_h612.png" background="true">$PARAM[image]</texture>
+                <texture diffuse="diffuse/poster_w430_h612.png">$PARAM[image]</texture>
                 <fadetime>background_fadetime</fadetime>
                 <aspectratio scalediffuse="false">scale</aspectratio>
             </control>

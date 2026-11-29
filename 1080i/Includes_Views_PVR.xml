@@ -134,7 +134,7 @@
                         <include content="Part_Box_Outline">
                             <control type="image">
                                 <aspectratio scalediffuse="false">keep</aspectratio>
-                                <texture background="true" diffuse="diffuse/landscape_w356_h200.png">$VAR[Image_Landscape]</texture>
+                                <texture diffuse="diffuse/landscape_w356_h200.png">$VAR[Image_Landscape]</texture>
                             </control>
                         </include>
                     </control>
@@ -199,7 +199,7 @@
                     <include content="Part_Box_Outline">
                         <control type="image">
                             <aspectratio scalediffuse="false" aligny="top">keep</aspectratio>
-                            <texture background="true" diffuse="diffuse/landscape_w356_h200.png">$VAR[Image_Landscape]</texture>
+                            <texture diffuse="diffuse/landscape_w356_h200.png">$VAR[Image_Landscape]</texture>
                         </control>
                     </include>
                 </control>

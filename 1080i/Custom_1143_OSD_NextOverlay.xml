@@ -36,7 +36,7 @@
                     <control type="group">
                         <include>Object_ItemBack</include>
                         <control type="image">
-                            <texture background="true" diffuse="diffuse/landscape_w410_h231.png">$VAR[Image_OSD_UpNext_Playlist_Landscape]</texture>
+                            <texture diffuse="diffuse/landscape_w410_h231.png">$VAR[Image_OSD_UpNext_Playlist_Landscape]</texture>
                             <aspectratio scalediffuse="false">keep</aspectratio>
                         </control>
                         <!-- <param name="top_title">$VAR[Label_OSD_UpNext_Playlist_TopTitle]</param>

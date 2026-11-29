@@ -5,7 +5,7 @@
         <param name="size">1280x720</param>
         <param name="variant">flixart_reflect</param>
         <definition>
-            <texture background="true" diffuse="special://skin/extras/diffuse/flixart/$PARAM[size]/$PARAM[variant].png" flipy="$PARAM[flipy]">$VAR[Image_Foreground]</texture>
+            <texture diffuse="special://skin/extras/diffuse/flixart/$PARAM[size]/$PARAM[variant].png" flipy="$PARAM[flipy]">$VAR[Image_Foreground]</texture>
         </definition>
     </include>
 

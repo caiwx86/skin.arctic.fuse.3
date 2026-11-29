@@ -298,7 +298,7 @@
                             <include content="Part_Box_Outline">
                                 <include>Size_Dialog_Pad</include>
                                 <control type="image">
-                                    <texture background="true">$INFO[Container($PARAM[listid]).ListItem.$PARAM[image]]</texture>
+                                    <texture>$INFO[Container($PARAM[listid]).ListItem.$PARAM[image]]</texture>
                                     <aspectratio>keep</aspectratio>
                                 </control>
                             </include>
@@ -443,7 +443,7 @@
                                     <width>40</width>
                                     <height>40</height>
                                     <bordersize>-12</bordersize>
-                                    <texture background="true" colordiffuse="dialog_fg_90">special://skin/extras/icons/circle-arrow-left.png</texture>
+                                    <texture colordiffuse="dialog_fg_90">special://skin/extras/icons/circle-arrow-left.png</texture>
                                     <visible>Integer.IsGreater(Container($PARAM[id]).NumItems,1)</visible>
                                 </control>
 
@@ -481,7 +481,7 @@
                                     <width>40</width>
                                     <height>40</height>
                                     <bordersize>-12</bordersize>
-                                    <texture background="true" colordiffuse="dialog_fg_90">special://skin/extras/icons/circle-arrow-right.png</texture>
+                                    <texture colordiffuse="dialog_fg_90">special://skin/extras/icons/circle-arrow-right.png</texture>
                                     <visible>Integer.IsGreater(Container($PARAM[id]).NumItems,1)</visible>
                                 </control>
                             </control>
