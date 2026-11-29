@@ -9,6 +9,7 @@
     <controls>
 
         <control type="group">
+            <visible>![Window.IsActive(playerprocessinfo) | Window.IsActive(DialogPlayerProcessInfo.xml)]</visible>
             <include>Animation_OSD_HideForInfoDialog</include>
             <include>OSD_HideControls</include>
 
