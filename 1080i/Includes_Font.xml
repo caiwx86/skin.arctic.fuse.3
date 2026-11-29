@@ -134,12 +134,6 @@
                 <param name="font_regular">$PARAM[font_regular]</param>
                 <param name="font_light">$PARAM[font_light]</param>
                 <param name="style_light">$PARAM[style_light]</param>
-            
-            <font>
-                <name>font23_narrow</name>
-                <filename>Inter-Regular.ttf</filename>
-                <size>21</size>
-            </font>
 </include>
 
             <!-- Title fonts -->
@@ -240,6 +234,11 @@
                 <name>font_tiny</name>
                 <filename>$PARAM[font_regular]</filename>
                 <size>$PARAM[size_tiny]</size>
+            </font>
+            <font>
+                <name>font23_narrow</name>
+                <filename>Inter-Regular.ttf</filename>
+                <size>21</size>
             </font>
             <font>
                 <name>font_hint</name>
