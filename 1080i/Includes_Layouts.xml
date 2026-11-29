@@ -32,7 +32,7 @@
                     <control type="label">
                         <bottom>0</bottom>
                         <height>20</height>
-                        <font>font_mini</font>
+                        <font>font_small</font>
                         <textcolor>dialog_fg_70</textcolor>
                         <label>$INFO[$PARAM[label2]]</label>
                         <haspath>true</haspath>
@@ -709,7 +709,7 @@
                             <param name="role">$INFO[ListItem.ChannelName]</param>
                             <param name="include_labels">$PARAM[include_detailed_labels]</param>
                             <control type="label">
-                                <font>font_mini</font>
+                                <font>font_small</font>
                                 <label>$INFO[ListItem.Label]</label>
                                 <align>left</align>
                                 <left>80</left>
@@ -734,7 +734,7 @@
                             <param name="textcolor_sub">$VAR[ColorSelected]</param>
                             <param name="include_labels">$PARAM[include_detailed_labels]</param>
                             <control type="label">
-                                <font>font_mini</font>
+                                <font>font_small</font>
                                 <label>$INFO[ListItem.Label]</label>
                                 <align>left</align>
                                 <left>80</left>
@@ -856,7 +856,7 @@
             </include>
 
             <control type="label">
-                <font>font_mini</font>
+                <font>font_small</font>
                 <label>$INFO[ListItem.$PARAM[affix]Title]</label>
                 <align>left</align>
                 <left>40</left>
@@ -933,7 +933,7 @@
                 <visible>![ListItem.IsRecording | ListItem.HasTimer | [ListItem.IsPlayable + !Skin.HasSetting(Indicator.DisablePVRGuideCatchUp)]]</visible>
             </include>
             <control type="label" id="1">
-                <font>font_mini</font>
+                <font>font_small</font>
                 <label>$INFO[ListItem.Label]</label>
                 <align>left</align>
                 <left>$PARAM[left_text]</left>
@@ -966,7 +966,7 @@
                 <visible>[ListItem.IsRecording | ListItem.HasTimer | [ListItem.IsPlayable + !Skin.HasSetting(Indicator.DisablePVRGuideCatchUp)]]</visible>
             </include>
             <control type="label" id="1">
-                <font>font_mini</font>
+                <font>font_small</font>
                 <label>$INFO[ListItem.Label]</label>
                 <align>left</align>
                 <left>$PARAM[left_text_slide]</left>
@@ -1249,7 +1249,7 @@
                     </include>
                 </control>
                 <control type="label">
-                    <font>font_mini</font>
+                    <font>font_small</font>
                     <label>$INFO[ListItem.Label]</label>
                     <align>left</align>
                     <left>80</left>
@@ -1341,7 +1341,7 @@
                         </include>
                         <control type="label">
                             <right>120</right>
-                            <font>font_mini</font>
+                            <font>font_small</font>
                             <include condition="$PARAM[selected]">Color_SelectedText</include>
                             <include content="Object_Label" condition="$PARAM[include_detailed_labels]">
                                 <param name="label">$VAR[Label_MediaList_Year_DetailedLabels]</param>
@@ -1355,7 +1355,7 @@
                         <control type="label">
                             <left>80</left>
                             <right>0</right>
-                            <font>font_mini</font>
+                            <font>font_small</font>
                             <include condition="$PARAM[selected]">Color_SelectedText</include>
                             <visible>![$PARAM[variation]]</visible>
                             <label>$VAR[Label_MediaList_Rating,            ,]</label>
@@ -1460,7 +1460,7 @@
                                         <visible>String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,video) | String.IsEqual(ListItem.DBType,episode) | String.IsEqual(ListItem.DBType,tvshow) | String.IsEqual(ListItem.DBType,season)</visible>
                                         <control type="label">
                                             <right>150</right>
-                                            <font>font_mini</font>
+                                            <font>font_small</font>
                                             <include condition="$PARAM[selected]">Color_SelectedText</include>
                                             <textcolor>main_fg_70</textcolor>
                                             <label>$VAR[Label_MediaList_Details_LeftLabel]</label>
@@ -1475,7 +1475,7 @@
                                         <control type="label">
                                             <right>0</right>
                                             <width>90</width>
-                                            <font>font_mini</font>
+                                            <font>font_small</font>
                                             <include condition="$PARAM[selected]">Color_SelectedText</include>
                                             <textcolor>main_fg_70</textcolor>
                                             <label fallback="— ——">$VAR[Label_MediaList_Details_RightLabel]</label>
@@ -1487,7 +1487,7 @@
                                         <visible>![String.IsEqual(ListItem.DBType,movie) | String.IsEqual(ListItem.DBType,video) | String.IsEqual(ListItem.DBType,episode) | String.IsEqual(ListItem.DBType,tvshow) | String.IsEqual(ListItem.DBType,season)]</visible>
                                         <control type="label">
                                             <right>60</right>
-                                            <font>font_mini</font>
+                                            <font>font_small</font>
                                             <include condition="$PARAM[selected]">Color_SelectedText</include>
                                             <textcolor>main_fg_70</textcolor>
                                             <label>$INFO[ListItem.Premiered]</label>
@@ -1659,7 +1659,7 @@
                     <aligny>center</aligny>
                     <height>100</height>
                     <centertop>50%</centertop>
-                    <font>font_mini</font>
+                    <font>font_small</font>
                     <textcolor>dialog_fg_70</textcolor>
                     <selectedcolor>dialog_fg_70</selectedcolor>
                     <label>$INFO[ListItem.Label2]</label>
@@ -1712,7 +1712,7 @@
                     <centertop>50%</centertop>
                     <height>95</height>
                     <aligny>center</aligny>
-                    <font>font_mini</font>
+                    <font>font_small</font>
                     <textcolor>main_fg_100</textcolor>
                     <selectedcolor>main_fg_100</selectedcolor>
                     <autoscroll>false</autoscroll>
@@ -2224,6 +2224,7 @@
                     <control type="image">
                         <include>Texture_Shadow_40</include>
                         <texture colordiffuse="black" border="20">common/box.png</texture>
+                        <visible>!String.IsEmpty($INFO[ListItem.Icon])</visible>
                     </control>
                     <control type="image">
                         <include content="Dimension_Padding">
@@ -2299,15 +2300,33 @@
                         <param name="affix">$PARAM[affix]</param>
                     </include>
                     <include content="Object_SelectBox" condition="$PARAM[selected]">
+                        <visible>!String.IsEmpty(ListItem.Art(poster))</visible>
                         <param name="affix">$PARAM[affix]</param>
                         <param name="indicator">$PARAM[indicator]</param>
                         <param name="focusbounce">true</param>
                     </include>
                 </control>
 
-            </control>
-
-        </definition>
+                <!-- Title overlay on the poster bottom (guaranteed visible) -->
+                <control type="image">
+                    <bottom>6</bottom>
+                    <height>30</height>
+                    <texture colordiffuse="B3000000">common/white.png</texture>
+                    <visible>![$PARAM[detailed]]</visible>
+                </control>
+                <control type="label">
+                    <bottom>8</bottom>
+                    <height>28</height>
+                    <left>6</left>
+                    <right>6</right>
+                    <align>center</align>
+                    <aligny>center</aligny>
+                    <font>font_small</font>
+                    <textcolor>main_fg_90</textcolor>
+                    <label>$INFO[ListItem.Label]</label>
+                    <visible>![$PARAM[detailed]]</visible>
+                </control>
+</control></definition>
     </include>
 
     <!-- Flyer: a detailed poster with labels over the artwork -->
@@ -2840,7 +2859,7 @@
                         <top>$PARAM[textbox_offset_y]</top>
                         <bottom>$PARAM[textbox_offset_y]</bottom>
                         <aligny>$PARAM[aligny]</aligny>
-                        <font>font_mini</font>
+                        <font>font_small</font>
                         <include content="Object_Label" condition="$PARAM[use_label2]">
                             <param name="label">$PARAM[label]$INFO[ListItem.Label2, - ,]</param>
                         </include>
@@ -2855,7 +2874,7 @@
                         <top>$PARAM[textbox_offset_y]</top>
                         <bottom>$PARAM[textbox_offset_y]</bottom>
                         <aligny>$PARAM[aligny]</aligny>
-                        <font>font_mini</font>
+                        <font>font_small</font>
                         <include content="Object_Label" condition="$PARAM[use_label2]">
                             <param name="label">$PARAM[label]$INFO[ListItem.Label2, - ,]</param>
                         </include>
