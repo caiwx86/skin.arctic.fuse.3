@@ -185,7 +185,8 @@
                     <visible>$PARAM[show_studio]</visible>
                 </control>
                 <control type="image" id="77880">
-                    <texture background="true" colordiffuse="$PARAM[colordiffuse]">$PARAM[image_hdrtype]</texture>
+                    <texture colordiffuse="$PARAM[colordiffuse]">$PARAM[image_hdrtype]</texture>
+                    <visible>!String.IsEmpty($PARAM[image_hdrtype])</visible>
                     <aspectratio>keep</aspectratio>
                     <height>$PARAM[mediaflag_height]</height>
                     <width>$PARAM[mediaflag_width]</width>
