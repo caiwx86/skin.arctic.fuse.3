@@ -2104,6 +2104,7 @@
                         <include content="Texture_Box_Highlight_V">
                             <param name="variant">-backing</param>
                         </include>
+                        <visible>!String.IsEmpty($PARAM[listitem].$PARAM[main_artwork])</visible>
                     </include>
                     <include content="Object_Layout_Image_Icon">
                         <param name="diffuse">$PARAM[diffuse]</param>
