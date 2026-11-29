@@ -2148,8 +2148,26 @@
                 </control>
 
             </control>
-
-        </definition>
+                <!-- Title overlay (keeps grid metrics unchanged) -->
+                <control type="image">
+                    <bottom>0</bottom>
+                    <height>34</height>
+                    <texture colordiffuse="B3000000">common/white.png</texture>
+                    <visible>![$PARAM[detailed]]</visible>
+                </control>
+                <control type="label">
+                    <bottom>0</bottom>
+                    <height>32</height>
+                    <left>8</left>
+                    <right>8</right>
+                    <align>center</align>
+                    <aligny>center</aligny>
+                    <font>font_mini</font>
+                    <textcolor>main_fg_90</textcolor>
+                    <label>$INFO[$PARAM[listitem].Label]</label>
+                    <visible>![$PARAM[detailed]]</visible>
+                </control>
+</definition>
     </include>
 
     <!-- Poster in a wide (view_ranked_item_w) item with a style layer drawn behind it: Ranked, Stack, Disc -->
