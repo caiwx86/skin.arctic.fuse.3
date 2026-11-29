@@ -387,7 +387,7 @@
                 <param name="border">0</param>
             </include>
             <aspectratio>keep</aspectratio>
-            <animation effect="rotate" condition="$PARAM[spinspinner]" start="0" end="360" loop="true" time="1000" center="auto">Conditional</animation>
+            <animation effect="rotate" condition="true" start="0" end="360" loop="true" time="1200" center="auto">Conditional</animation>
         </definition>
     </include>
 

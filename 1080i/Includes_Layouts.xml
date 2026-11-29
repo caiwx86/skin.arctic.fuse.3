@@ -2224,6 +2224,7 @@
                     <control type="image">
                         <include>Texture_Shadow_40</include>
                         <texture colordiffuse="black" border="20">common/box.png</texture>
+                        <visible>!String.IsEmpty($INFO[ListItem.Icon])</visible>
                     </control>
                     <control type="image">
                         <include content="Dimension_Padding">
@@ -2306,8 +2307,19 @@
                 </control>
 
             </control>
-
-        </definition>
+                <!-- Poster title underneath the artwork -->
+                <control type="label">
+                    <top>$PARAM[item_h]</top>
+                    <height>30</height>
+                    <left>6</left>
+                    <right>6</right>
+                    <align>center</align>
+                    <aligny>top</aligny>
+                    <font>font_mini</font>
+                    <textcolor>main_fg_70</textcolor>
+                    <label>$INFO[$PARAM[listitem].Label]</label>
+                    <visible>![$PARAM[detailed]]</visible>
+                </control></definition>
     </include>
 
     <!-- Flyer: a detailed poster with labels over the artwork -->
