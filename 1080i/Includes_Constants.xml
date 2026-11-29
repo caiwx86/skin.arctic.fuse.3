@@ -49,7 +49,7 @@
     <constant name="infodialog_artwork_wrap_offset">2400</constant>
 
     <!-- View ItemLayouts -->
-    <constant name="view_poster_itemlayout_h">350</constant>
+    <constant name="view_poster_itemlayout_h">358</constant>
     <constant name="view_poster_item_h">310</constant>
     <constant name="view_poster_itemlayout_w">257.14</constant>
     <constant name="view_poster_item_w">217.14</constant>
