@@ -445,15 +445,6 @@
                     <fadetime>0</fadetime>
                     <texture>$INFO[Window(Home).Property(TMDbHelper.Player.clearlogo)]</texture>
                     <visible>!String.IsEmpty(Window(Home).Property(TMDbHelper.Player.clearlogo))</visible>
-                    <visible>!String.IsEqual($PARAM[listitem],VideoPlayer)</visible>
-                    <visible>String.IsEqual($PARAM[listitem],VideoPlayer)</visible>
-                </control>
-<control type="image">
-                    <height>info_title_logo_h</height>
-                    <aspectratio align="left" aligny="center">keep</aspectratio>
-                    <fadetime>0</fadetime>
-                    <texture>$INFO[Window(Home).Property(TMDbHelper.Player.clearlogo)]</texture>
-                    <visible>!String.IsEmpty(Window(Home).Property(TMDbHelper.Player.clearlogo))</visible>
                     <visible>String.IsEqual($PARAM[listitem],VideoPlayer)</visible>
                 </control>
                 <control type="image">
@@ -555,7 +546,6 @@
                 <!-- OSD: fallback text when no online logo -->
                 <control type="group">
                     <visible>String.IsEqual($PARAM[listitem],VideoPlayer)</visible>
-                    <visible>[String.IsEmpty(Window(Home).Property(TMDbHelper.Player.clearlogo)) + String.IsEmpty(Window(Home).Property(TMDbHelper.Player.tvshow.clearlogo))]</visible>
                     <include content="Info_Title_Text">
                         <param name="title">$PARAM[container]$PARAM[listitem].TVShowTitle</param>
                         <param name="colordiffuse">$PARAM[colordiffuse]</param>
