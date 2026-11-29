@@ -567,12 +567,7 @@
                     <height>40</height>
                 </control>
 
-                <include content="Info_Title">
-                    <param name="colordiffuse">panel_fg</param>
-                    <param name="container" />
-                    <param name="listitem">VideoPlayer</param>
-                    <param name="service">Player</param>
-                </include>
+                <include>OSD_TextTitle</include>
 
                 <include content="Info_Line">
                     <param name="colordiffuse">panel_fg</param>
@@ -1114,14 +1109,7 @@
         <control type="grouplist">
             <orientation>vertical</orientation>
             <align>bottom</align>
-            <include content="Info_Title">
-                <param name="colordiffuse">panel_fg</param>
-                <param name="container" />
-                <param name="service">Player</param>
-                <param name="listitem">$PARAM[listitem]</param>
-                <param name="left">0</param>
-                <param name="width">$PARAM[top_logo_width]</param>
-                            </include>
+            <include>OSD_TextTitle</include>
             <control type="group">
                 <top>-10</top>
                 <height>50</height>
@@ -1336,6 +1324,32 @@
                     <param name="iconoffset_condition">$PARAM[iconoffset_condition]</param>
                 </include>
 
+            </control>
+        </definition>
+    </include>
+
+    <include name="OSD_TextTitle">
+        <param name="container"></param>
+        <param name="listitem">VideoPlayer</param>
+        <definition>
+            <control type="group">
+                <height>44</height>
+                <control type="label">
+                    <height>44</height>
+                    <aligny>center</aligny>
+                    <font>font_tiny_bold</font>
+                    <textcolor>panel_fg</textcolor>
+                    <label>$INFO[$PARAM[container]$PARAM[listitem].TVShowTitle]</label>
+                    <visible>!String.IsEmpty($PARAM[container]$PARAM[listitem].TVShowTitle)</visible>
+                </control>
+                <control type="label">
+                    <height>44</height>
+                    <aligny>center</aligny>
+                    <font>font_tiny_bold</font>
+                    <textcolor>panel_fg</textcolor>
+                    <label>$INFO[$PARAM[container]$PARAM[listitem].Title]</label>
+                    <visible>String.IsEmpty($PARAM[container]$PARAM[listitem].TVShowTitle) + !String.IsEmpty($PARAM[container]$PARAM[listitem].Title)</visible>
+                </control>
             </control>
         </definition>
     </include>
