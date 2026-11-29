@@ -307,4 +307,10 @@
 
     </include>
 
+
+    <!-- Used by add-on supplied windows (e.g. plugin.video.filteredmovies) that
+         include the active skin DefaultBackground. -->
+    <include name="DefaultBackground">
+        <include>Background</include>
+    </include>
 </includes>
