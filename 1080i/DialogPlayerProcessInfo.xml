@@ -14,10 +14,10 @@
 			<width>2000</width>
 			<height>600</height>
 			<control type="image">
-				<texture colordiffuse="73000000">ppicodecs/ppinf.png</texture>
+				<texture colordiffuse="B3000000">ppicodecs/ppinf.png</texture>
 			</control>
 			<control type="image">
-				<texture colordiffuse="1A000000">ppicodecs/ppinf.png</texture>
+				<texture colordiffuse="33000000">ppicodecs/ppinf.png</texture>
 			</control>
 		</control>
 		<!-- Codec logos -->
@@ -94,7 +94,7 @@
 					<top>20</top>
 					<label>$LOCALIZE[32001]:</label>
 					<font>font_tiny</font>
-					<textcolor>$VAR[ColorHighlight]</textcolor>
+					<textcolor>FF00A2FF</textcolor>
 				</control>
 				<control type="label">
 					<left>240</left>
@@ -108,7 +108,7 @@
 					<top>55</top>
 					<label>$LOCALIZE[32027]:</label>
 					<font>font_tiny</font>
-					<textcolor>$VAR[ColorHighlight]</textcolor>
+					<textcolor>FF00A2FF</textcolor>
 				</control>
 				<control type="label">
 					<left>240</left>
@@ -132,12 +132,12 @@
 					<top>90</top>
 					<label>$LOCALIZE[32035]:</label>
 					<font>font_tiny</font>
-					<textcolor>$VAR[ColorHighlight]</textcolor>
+					<textcolor>FF00A2FF</textcolor>
 				</control>
 				<control type="label">
 					<left>240</left>
 					<top>90</top>
-					<label>$INFO[Player.Process(video.bit.depth)]-bit [COLOR $VAR[ColorHighlight]]l[/COLOR] $INFO[Player.Process(videodar)](AR) [COLOR $VAR[ColorHighlight]]l[/COLOR] [UPPERCASE]$INFO[VideoPlayer.VideoCodec][/UPPERCASE]</label>
+					<label>$INFO[Player.Process(video.bit.depth)]-bit [COLOR FF00A2FF]l[/COLOR] $INFO[Player.Process(videodar)](AR) [COLOR FF00A2FF]l[/COLOR] [UPPERCASE]$INFO[VideoPlayer.VideoCodec][/UPPERCASE]</label>
 					<font>font_tiny</font>
 					<textcolor>dialog_fg_90</textcolor>
 				</control>
@@ -146,12 +146,12 @@
 					<top>125</top>
 					<label>$LOCALIZE[32005]:</label>
 					<font>font_tiny</font>
-					<textcolor>$VAR[ColorHighlight]</textcolor>
+					<textcolor>FF00A2FF</textcolor>
 				</control>
 				<control type="label">
 					<left>240</left>
 					<top>125</top>
-					<label>[UPPERCASE]$INFO[Player.Process(videodecoder)][/UPPERCASE] ($VAR[VideoDecoder]) [COLOR $VAR[ColorHighlight]]l[/COLOR] [CAPITALIZE]$INFO[Player.Process(deintmethod)][/CAPITALIZE]</label>
+					<label>[UPPERCASE]$INFO[Player.Process(videodecoder)][/UPPERCASE] ($VAR[VideoDecoder]) [COLOR FF00A2FF]l[/COLOR] [CAPITALIZE]$INFO[Player.Process(deintmethod)][/CAPITALIZE]</label>
 					<font>font_tiny</font>
 					<textcolor>dialog_fg_90</textcolor>
 				</control>
@@ -160,7 +160,7 @@
 					<top>160</top>
 					<label>$LOCALIZE[32047]:</label>
 					<font>font_tiny</font>
-					<textcolor>$VAR[ColorHighlight]</textcolor>
+					<textcolor>FF00A2FF</textcolor>
 				</control>
 				<control type="label">
 					<left>240</left>
@@ -173,7 +173,7 @@
 					<top>195</top>
 					<label>$LOCALIZE[32092]:</label>
 					<font>font_tiny</font>
-					<textcolor>$VAR[ColorHighlight]</textcolor>
+					<textcolor>FF00A2FF</textcolor>
 				</control>
 				<control type="label">
 					<left>240</left>
@@ -215,7 +215,7 @@
 					<top>55</top>
 					<label>$LOCALIZE[32048]:</label>
 					<font>font_tiny</font>
-					<textcolor>$VAR[ColorHighlight]</textcolor>
+					<textcolor>FF00A2FF</textcolor>
 				</control>
 				<control type="label">
 					<left>240</left>
@@ -223,7 +223,7 @@
 					<label>$VAR[NonConvertedcodectypeVar] $VAR[DVProfileVar]$VAR[DVELVar]$VAR[VideoConvVar]</label>
 					<font>font_tiny</font>
 					<textcolor>dialog_fg_90</textcolor>
-					<visible>!String.Contains(Player.Process(amlogic.vs10.mode),Bypass)</visible>
+					<visible>!String.IsEqual(Player.Process(amlogic.vs10.mode),Bypass)</visible>
 				</control>
 				<control type="label">
 					<left>240</left>
@@ -231,14 +231,14 @@
 					<label>(Bypass) $VAR[NonConvertedcodectypeVar] $VAR[DVProfileVar]$VAR[DVELVar]</label>
 					<font>font_tiny</font>
 					<textcolor>dialog_fg_90</textcolor>
-					<visible>String.Contains(Player.Process(amlogic.vs10.mode),Bypass)</visible>
+					<visible>String.IsEqual(Player.Process(amlogic.vs10.mode),Bypass)</visible>
 				</control>
 				<!-- Video mode -->
 				<control type="label">
 					<top>90</top>
 					<label>$LOCALIZE[32000]:</label>
 					<font>font_tiny</font>
-					<textcolor>$VAR[ColorHighlight]</textcolor>
+					<textcolor>FF00A2FF</textcolor>
 				</control>
 				<control type="label">
 					<left>240</left>
@@ -252,7 +252,7 @@
 					<top>125</top>
 					<label>$LOCALIZE[32023]:</label>
 					<font>font_tiny</font>
-					<textcolor>$VAR[ColorHighlight]</textcolor>
+					<textcolor>FF00A2FF</textcolor>
 				</control>
 				<control type="label">
 					<left>240</left>
@@ -266,7 +266,7 @@
 					<top>160</top>
 					<label>$LOCALIZE[32002]:</label>
 					<font>font_tiny</font>
-					<textcolor>$VAR[ColorHighlight]</textcolor>
+					<textcolor>FF00A2FF</textcolor>
 				</control>
 				<control type="label">
 					<left>240</left>
@@ -289,7 +289,7 @@
 					<top>195</top>
 					<label>$LOCALIZE[32013]:</label>
 					<font>font_tiny</font>
-					<textcolor>$VAR[ColorHighlight]</textcolor>
+					<textcolor>FF00A2FF</textcolor>
 				</control>
 				<control type="label">
 					<left>240</left>
@@ -338,12 +338,12 @@
 					<top>230</top>
 					<label>$LOCALIZE[32036]:</label>
 					<font>font_tiny</font>
-					<textcolor>$VAR[ColorHighlight]</textcolor>
+					<textcolor>FF00A2FF</textcolor>
 				</control>
 				<control type="label">
 					<left>240</left>
 					<top>230</top>
-					<label>$INFO[System.FPS] fps [COLOR $VAR[ColorHighlight]]I[/COLOR] $INFO[Player.Process(amlogic.video.fps.info)]</label>
+					<label>$INFO[System.FPS] fps [COLOR FF00A2FF]I[/COLOR] $INFO[Player.Process(amlogic.video.fps.info)]</label>
 					<font>font_tiny</font>
 					<textcolor>dialog_fg_90</textcolor>
 				</control>
@@ -352,7 +352,7 @@
 					<top>230</top>
 					<label>-></label>
 					<font>font_tiny</font>
-					<textcolor>$VAR[ColorHighlight]</textcolor>
+					<textcolor>FF00A2FF</textcolor>
 				</control>
 				<control type="label">
 					<left>565</left>
@@ -393,12 +393,12 @@
 					<top>20</top>
 					<label>$LOCALIZE[32046]:</label>
 					<font>font_tiny</font>
-					<textcolor>$VAR[ColorHighlight]</textcolor>
+					<textcolor>FF00A2FF</textcolor>
 				</control>
 				<control type="label">
 					<left>240</left>
 					<top>20</top>
-					<label>[COLOR dialog_fg_90]$VAR[AudioCodecVar]  $VAR[AudioChannelsVar][/COLOR][COLOR dialog_fg_70]$VAR[AudioCodecSpatialVar][/COLOR] [COLOR $VAR[ColorHighlight]]l[/COLOR] [COLOR dialog_fg_90]$INFO[Player.Process(audiobitspersample)]-bit[/COLOR] [COLOR $VAR[ColorHighlight]]l[/COLOR] [COLOR dialog_fg_90]$INFO[Player.Process(audio.sample.rate)] kHz[/COLOR]</label>
+					<label>[COLOR dialog_fg_90]$VAR[AudioCodecVar]  $VAR[AudioChannelsVar][/COLOR][COLOR dialog_fg_70]$VAR[AudioCodecSpatialVar][/COLOR] [COLOR FF00A2FF]l[/COLOR] [COLOR dialog_fg_90]$INFO[Player.Process(audiobitspersample)]-bit[/COLOR] [COLOR FF00A2FF]l[/COLOR] [COLOR dialog_fg_90]$INFO[Player.Process(audio.sample.rate)] kHz[/COLOR]</label>
 					<font>font_tiny</font>
 				</control>
 				<!-- Audio channels -->
@@ -406,7 +406,7 @@
 					<top>55</top>
 					<label>$LOCALIZE[21444]:</label>
 					<font>font_tiny</font>
-					<textcolor>$VAR[ColorHighlight]</textcolor>
+					<textcolor>FF00A2FF</textcolor>
 				</control>
 				<control type="label">
 					<left>240</left>
@@ -419,7 +419,7 @@
 					<top>90</top>
 					<label>$LOCALIZE[32091]:</label>
 					<font>font_tiny</font>
-					<textcolor>$VAR[ColorHighlight]</textcolor>
+					<textcolor>FF00A2FF</textcolor>
 				</control>
 				<control type="label">
 					<left>240</left>
@@ -450,7 +450,7 @@
 					<top>125</top>
 					<label>$LOCALIZE[32004]:</label>
 					<font>font_tiny</font>
-					<textcolor>$VAR[ColorHighlight]</textcolor>
+					<textcolor>FF00A2FF</textcolor>
 				</control>
 				<control type="label">
 					<left>240</left>
@@ -464,7 +464,7 @@
 					<top>160</top>
 					<label>$LOCALIZE[32052]:</label>
 					<font>font_tiny</font>
-					<textcolor>$VAR[ColorHighlight]</textcolor>
+					<textcolor>FF00A2FF</textcolor>
 				</control>
 				<control type="label">
 					<left>240</left>
@@ -478,7 +478,7 @@
 				<control type="label">
 					<left>240</left>
 					<top>160</top>
-					<label>[UPPERCASE]$INFO[VideoPlayer.AudioLanguage][/UPPERCASE] [COLOR $VAR[ColorHighlight]]l[/COLOR] $INFO[VideoPlayer.AudioLanguageEx]</label>
+					<label>[UPPERCASE]$INFO[VideoPlayer.AudioLanguage][/UPPERCASE] [COLOR FF00A2FF]l[/COLOR] $INFO[VideoPlayer.AudioLanguageEx]</label>
 					<font>font_tiny</font>
 					<textcolor>dialog_fg_90</textcolor>
 					<visible>!String.IsEmpty(VideoPlayer.AudioLanguage)</visible>
@@ -498,7 +498,7 @@
 					<top>195</top>
 					<label>$LOCALIZE[32053]:</label>
 					<font>font_tiny</font>
-					<textcolor>$VAR[ColorHighlight]</textcolor>
+					<textcolor>FF00A2FF</textcolor>
 				</control>
 				<control type="label">
 					<left>240</left>
@@ -561,7 +561,7 @@
 					<top>55</top>
 					<label>$LOCALIZE[32032]:</label>
 					<font>font_tiny</font>
-					<textcolor>$VAR[ColorHighlight]</textcolor>
+					<textcolor>FF00A2FF</textcolor>
 				</control>
 				<control type="label">
 					<left>240</left>
@@ -590,7 +590,7 @@
 					<top>90</top>
 					<label>$LOCALIZE[32050]:</label>
 					<font>font_tiny</font>
-					<textcolor>$VAR[ColorHighlight]</textcolor>
+					<textcolor>FF00A2FF</textcolor>
 				</control>
 				<control type="label">
 					<left>240</left>
@@ -604,7 +604,7 @@
 					<top>125</top>
 					<label>$LOCALIZE[32014]:</label>
 					<font>font_tiny</font>
-					<textcolor>$VAR[ColorHighlight]</textcolor>
+					<textcolor>FF00A2FF</textcolor>
 				</control>
 				<control type="label">
 					<top>125</top>
@@ -633,12 +633,12 @@
 					<top>195</top>
 					<label>$LOCALIZE[32034]:</label>
 					<font>font_tiny</font>
-					<textcolor>$VAR[ColorHighlight]</textcolor>
+					<textcolor>FF00A2FF</textcolor>
 				</control>
 				<control type="label">
 					<left>240</left>
 					<top>195</top>
-					<label>$INFO[system.memory(used.percent)] [COLOR $VAR[ColorHighlight]]l[/COLOR] ($INFO[system.memory(used)] [COLOR dialog_fg_70]/[/COLOR] $INFO[system.memory(total)])</label>
+					<label>$INFO[system.memory(used.percent)] [COLOR FF00A2FF]l[/COLOR] ($INFO[system.memory(used)] [COLOR dialog_fg_70]/[/COLOR] $INFO[system.memory(total)])</label>
 					<font>font_tiny</font>
 					<textcolor>dialog_fg_90</textcolor>
 				</control>
@@ -689,7 +689,7 @@
 					<top>20</top>
 					<label>$LOCALIZE[32008]:</label>
 					<font>font_tiny</font>
-					<textcolor>$VAR[ColorHighlight]</textcolor>
+					<textcolor>FF00A2FF</textcolor>
 				</control>
 				<control type="label">
 					<top>20</top>
@@ -720,7 +720,7 @@
 					<top>55</top>
 					<label>$LOCALIZE[32009]:</label>
 					<font>font_tiny</font>
-					<textcolor>$VAR[ColorHighlight]</textcolor>
+					<textcolor>FF00A2FF</textcolor>
 				</control>
 				<control type="label">
 					<top>55</top>
@@ -751,7 +751,7 @@
 					<top>90</top>
 					<label>$LOCALIZE[32010]:</label>
 					<font>font_tiny</font>
-					<textcolor>$VAR[ColorHighlight]</textcolor>
+					<textcolor>FF00A2FF</textcolor>
 				</control>
 				<control type="label">
 					<top>90</top>
@@ -782,7 +782,7 @@
 					<top>125</top>
 					<label>$LOCALIZE[32011]:</label>
 					<font>font_tiny</font>
-					<textcolor>$VAR[ColorHighlight]</textcolor>
+					<textcolor>FF00A2FF</textcolor>
 				</control>
 				<control type="label">
 					<top>125</top>
@@ -813,7 +813,7 @@
 					<top>160</top>
 					<label>$LOCALIZE[32025]:</label>
 					<font>font_tiny</font>
-					<textcolor>$VAR[ColorHighlight]</textcolor>
+					<textcolor>FF00A2FF</textcolor>
 					<visible>!String.IsEmpty(VideoPlayer.HdrType)</visible>
 				</control>
 				<control type="label">
@@ -840,7 +840,7 @@
 					<top>195</top>
 					<label>$LOCALIZE[32026]:</label>
 					<font>font_tiny</font>
-					<textcolor>$VAR[ColorHighlight]</textcolor>
+					<textcolor>FF00A2FF</textcolor>
 					<visible>!String.IsEmpty(VideoPlayer.HdrType)</visible>
 				</control>
 				<control type="label">
@@ -874,7 +874,7 @@
 					<top>266</top>
 					<label>RPU:</label>
 					<font>font_tiny</font>
-					<textcolor>$VAR[ColorHighlight]</textcolor>
+					<textcolor>FF00A2FF</textcolor>
 				</control>
 				<control type="label">
 					<left>90</left>
@@ -888,7 +888,7 @@
 					<left>170</left>
 					<label>BASE:</label>
 					<font>font_tiny</font>
-					<textcolor>$VAR[ColorHighlight]</textcolor>
+					<textcolor>FF00A2FF</textcolor>
 				</control>
 				<control type="label">
 					<left>250</left>
@@ -902,7 +902,7 @@
 					<left>300</left>
 					<label>EL Layer:</label>
 					<font>font_tiny</font>
-					<textcolor>$VAR[ColorHighlight]</textcolor>
+					<textcolor>FF00A2FF</textcolor>
 				</control>
 				<control type="label">
 					<left>410</left>
@@ -917,7 +917,7 @@
 					<left>480</left>
 					<label>VS10:</label>
 					<font>font_tiny</font>
-					<textcolor>$VAR[ColorHighlight]</textcolor>
+					<textcolor>FF00A2FF</textcolor>
 				</control>
 				<control type="label">
 					<left>558</left>
@@ -938,14 +938,14 @@
 					<top>300</top>
 					<label>$LOCALIZE[32041]:</label>
 					<font>font_tiny</font>
-					<textcolor>$VAR[ColorHighlight]</textcolor>
+					<textcolor>FF00A2FF</textcolor>
 				</control>
 				<control type="label">
 					<left>332</left>
 					<top>300</top>
 					<width>200</width>
 					<align>right</align>
-					<label>$INFO[Player.Process(video.dovi.source.min.nits)] [COLOR $VAR[ColorHighlight]]l[/COLOR] $INFO[Player.Process(video.dovi.source.max.nits)]</label>
+					<label>$INFO[Player.Process(video.dovi.source.min.nits)] [COLOR FF00A2FF]l[/COLOR] $INFO[Player.Process(video.dovi.source.max.nits)]</label>
 					<font>font_tiny</font>
 					<textcolor>dialog_fg_90</textcolor>
 				</control>
@@ -962,14 +962,14 @@
 					<top>335</top>
 					<label>$LOCALIZE[32042]:</label>
 					<font>font_tiny</font>
-					<textcolor>$VAR[ColorHighlight]</textcolor>
+					<textcolor>FF00A2FF</textcolor>
 				</control>
 				<control type="label">
 					<left>332</left>
 					<top>335</top>
 					<width>200</width>
 					<align>right</align>
-					<label>$INFO[Player.Process(video.dovi.l6.max.cll)] [COLOR $VAR[ColorHighlight]]l[/COLOR] $INFO[Player.Process(video.dovi.l6.max.fall)]</label>
+					<label>$INFO[Player.Process(video.dovi.l6.max.cll)] [COLOR FF00A2FF]l[/COLOR] $INFO[Player.Process(video.dovi.l6.max.fall)]</label>
 					<font>font_tiny</font>
 					<textcolor>dialog_fg_90</textcolor>
 				</control>
@@ -986,14 +986,14 @@
 					<top>370</top>
 					<label>$LOCALIZE[32043]:</label>
 					<font>font_tiny</font>
-					<textcolor>$VAR[ColorHighlight]</textcolor>
+					<textcolor>FF00A2FF</textcolor>
 				</control>
 				<control type="label">
 					<left>232</left>
 					<top>370</top>
 					<width>300</width>
 					<align>right</align>
-					<label>$INFO[Player.Process(video.dovi.l1.min.nits)] [COLOR $VAR[ColorHighlight]]l[/COLOR] $INFO[Player.Process(video.dovi.l1.max.nits)] [COLOR $VAR[ColorHighlight]]l[/COLOR] $INFO[Player.Process(video.dovi.l1.avg.nits)]</label>
+					<label>$INFO[Player.Process(video.dovi.l1.min.nits)] [COLOR FF00A2FF]l[/COLOR] $INFO[Player.Process(video.dovi.l1.max.nits)] [COLOR FF00A2FF]l[/COLOR] $INFO[Player.Process(video.dovi.l1.avg.nits)]</label>
 					<font>font_tiny</font>
 					<textcolor>dialog_fg_90</textcolor>
 				</control>
@@ -1010,14 +1010,14 @@
 					<top>405</top>
 					<label>$LOCALIZE[32044]:</label>
 					<font>font_tiny</font>
-					<textcolor>$VAR[ColorHighlight]</textcolor>
+					<textcolor>FF00A2FF</textcolor>
 				</control>
 				<control type="label">
 					<left>210</left>
 					<top>405</top>
 					<width>300</width>
 					<align>right</align>
-					<label>$INFO[Player.Process(video.dovi.l1.min.pq)] [COLOR $VAR[ColorHighlight]]l[/COLOR] $INFO[Player.Process(video.dovi.l1.max.pq)] [COLOR $VAR[ColorHighlight]]l[/COLOR] $INFO[Player.Process(video.dovi.l1.avg.pq)]</label>
+					<label>$INFO[Player.Process(video.dovi.l1.min.pq)] [COLOR FF00A2FF]l[/COLOR] $INFO[Player.Process(video.dovi.l1.max.pq)] [COLOR FF00A2FF]l[/COLOR] $INFO[Player.Process(video.dovi.l1.avg.pq)]</label>
 					<font>font_tiny</font>
 					<textcolor>dialog_fg_90</textcolor>
 				</control>
@@ -1034,7 +1034,7 @@
 					<top>440</top>
 					<label>$LOCALIZE[32067]:</label>
 					<font>font_tiny</font>
-					<textcolor>$VAR[ColorHighlight]</textcolor>
+					<textcolor>FF00A2FF</textcolor>
 					<visible>String.IsEqual(Player.Process(video.dovi.has.l5),1)</visible>
 				</control>
 				<control type="label">
@@ -1042,7 +1042,7 @@
 					<width>300</width>
 					<align>right</align>
 					<top>440</top>
-					<label>$INFO[Player.Process(video.dovi.l5.top.offset)] pix [COLOR $VAR[ColorHighlight]]l[/COLOR] $INFO[Player.Process(video.dovi.l5.bottom.offset)] pix</label>
+					<label>$INFO[Player.Process(video.dovi.l5.top.offset)] pix [COLOR FF00A2FF]l[/COLOR] $INFO[Player.Process(video.dovi.l5.bottom.offset)] pix</label>
 					<font>font_tiny</font>
 					<textcolor>dialog_fg_90</textcolor>
 					<visible>String.IsEqual(Player.Process(video.dovi.has.l5),1)</visible>
@@ -1051,7 +1051,7 @@
 					<top>475</top>
 					<label>$LOCALIZE[32068]:</label>
 					<font>font_tiny</font>
-					<textcolor>$VAR[ColorHighlight]</textcolor>
+					<textcolor>FF00A2FF</textcolor>
 					<visible>String.IsEqual(Player.Process(video.dovi.has.l5),1)</visible>
 				</control>
 				<control type="label">
@@ -1059,7 +1059,7 @@
 					<width>300</width>
 					<align>right</align>
 					<top>475</top>
-					<label>$INFO[Player.Process(video.dovi.l5.left.offset)] pix [COLOR $VAR[ColorHighlight]]l[/COLOR] $INFO[Player.Process(video.dovi.l5.right.offset)] pix</label>
+					<label>$INFO[Player.Process(video.dovi.l5.left.offset)] pix [COLOR FF00A2FF]l[/COLOR] $INFO[Player.Process(video.dovi.l5.right.offset)] pix</label>
 					<font>font_tiny</font>
 					<textcolor>dialog_fg_90</textcolor>
 					<visible>String.IsEqual(Player.Process(video.dovi.has.l5),1)</visible>
