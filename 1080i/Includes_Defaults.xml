@@ -347,4 +347,19 @@
     </include>
 
 
+    <include name="defs_dialog_colorbutton">
+        <align>center</align>
+        <aligny>center</aligny>
+        <font>font_mini</font>
+        <textoffsetx>30</textoffsetx>
+        <textcolor>main_fg_70</textcolor>
+        <selectedcolor>main_fg_70</selectedcolor>
+        <focusedcolor>$VAR[ColorSelected]</focusedcolor>
+        <disabledcolor>main_fg_30</disabledcolor>
+        <include>Texture_Button</include>
+        <colorwidth>84</colorwidth>
+        <colorheight>24</colorheight>
+        <texturecolormask>buttons/colorpicker.png</texturecolormask>
+        <pulseonselect>false</pulseonselect>
+    </include>
 </includes>
