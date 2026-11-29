@@ -1328,27 +1328,21 @@
         </definition>
     </include>
 
+    
     <include name="OSD_TextTitle">
         <param name="container"></param>
         <param name="listitem">VideoPlayer</param>
         <definition>
             <control type="group">
+                <width>900</width>
                 <height>44</height>
                 <control type="label">
+                    <width>900</width>
                     <height>44</height>
                     <aligny>center</aligny>
-                    <font>font_tiny_bold</font>
+                    <font>font_tiny</font>
                     <textcolor>panel_fg</textcolor>
-                    <label>$INFO[$PARAM[container]$PARAM[listitem].TVShowTitle]</label>
-                    <visible>!String.IsEmpty($PARAM[container]$PARAM[listitem].TVShowTitle)</visible>
-                </control>
-                <control type="label">
-                    <height>44</height>
-                    <aligny>center</aligny>
-                    <font>font_tiny_bold</font>
-                    <textcolor>panel_fg</textcolor>
-                    <label>$INFO[$PARAM[container]$PARAM[listitem].Title]</label>
-                    <visible>String.IsEmpty($PARAM[container]$PARAM[listitem].TVShowTitle) + !String.IsEmpty($PARAM[container]$PARAM[listitem].Title)</visible>
+                    <label>$INFO[$PARAM[container]$PARAM[listitem].TVShowTitle]$INFO[$PARAM[container]$PARAM[listitem].Title]</label>
                 </control>
             </control>
         </definition>
