@@ -2291,6 +2291,20 @@
                     <param name="use_label2">$PARAM[use_label2]</param>
                 </include>
 
+                <!-- Title below the poster (does not cover the artwork) -->
+                <control type="label">
+                    <top>312</top>
+                    <left>2</left>
+                    <right>8</right>
+                    <height>34</height>
+                    <align>center</align>
+                    <aligny>center</aligny>
+                    <font>font_small</font>
+                    <textcolor>main_fg_90</textcolor>
+                    <scroll>true</scroll>
+                    <label>$INFO[ListItem.Label]</label>
+                    <visible>![$PARAM[detailed]]</visible>
+                </control>
                 <control type="group">
                     <include content="Object_ContentBanner" condition="$PARAM[indicator]">
                     </include>
@@ -2307,25 +2321,6 @@
                     </include>
                 </control>
 
-                <!-- Title overlay on the poster bottom (guaranteed visible) -->
-                <control type="image">
-                    <bottom>6</bottom>
-                    <height>30</height>
-                    <texture colordiffuse="B3000000">common/white.png</texture>
-                    <visible>![$PARAM[detailed]]</visible>
-                </control>
-                <control type="label">
-                    <bottom>8</bottom>
-                    <height>28</height>
-                    <left>6</left>
-                    <right>6</right>
-                    <align>center</align>
-                    <aligny>center</aligny>
-                    <font>font_small</font>
-                    <textcolor>main_fg_90</textcolor>
-                    <label>$INFO[ListItem.Label]</label>
-                    <visible>![$PARAM[detailed]]</visible>
-                </control>
 </control></definition>
     </include>
 
