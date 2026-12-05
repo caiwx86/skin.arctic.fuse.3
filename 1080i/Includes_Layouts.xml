@@ -2307,22 +2307,36 @@
                     </include>
                 </control>
 
-                <!-- Title overlay on the poster bottom (guaranteed visible) -->
+                <!-- Title overlay: bottom fade, centred, scrolls when the title overflows -->
                 <control type="image">
-                    <bottom>6</bottom>
-                    <height>30</height>
-                    <texture colordiffuse="B3000000">common/white.png</texture>
+                    <bottom>0</bottom>
+                    <height>96</height>
+                    <texture colordiffuse="FF000000">common/gradient-v.png</texture>
                     <visible>![$PARAM[detailed]]</visible>
                 </control>
+                <!-- soft shadow so the title stays readable on bright artwork -->
                 <control type="label">
-                    <bottom>8</bottom>
-                    <height>28</height>
-                    <left>6</left>
-                    <right>6</right>
+                    <bottom>15</bottom>
+                    <height>30</height>
+                    <left>8</left>
+                    <right>8</right>
                     <align>center</align>
                     <aligny>center</aligny>
                     <font>font_small</font>
-                    <textcolor>main_fg_90</textcolor>
+                    <textcolor>A0000000</textcolor>
+                    <label>$INFO[ListItem.Label]</label>
+                    <visible>![$PARAM[detailed]]</visible>
+                </control>
+                <control type="label">
+                    <bottom>16</bottom>
+                    <height>30</height>
+                    <left>8</left>
+                    <right>8</right>
+                    <align>center</align>
+                    <aligny>center</aligny>
+                    <font>font_small</font>
+                    <textcolor>FFFFFFFF</textcolor>
+                    <scroll>true</scroll>
                     <label>$INFO[ListItem.Label]</label>
                     <visible>![$PARAM[detailed]]</visible>
                 </control>
