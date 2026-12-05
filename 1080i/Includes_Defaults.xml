@@ -385,4 +385,21 @@
     </include>
 
 
+
+    <include name="defs_dialog_colorbutton">
+        <param name="fg">dialog_fg</param>
+        <param name="fill">dialog_fg_06</param>
+        <definition>
+            <align>center</align>
+            <aligny>center</aligny>
+            <font>font_mini</font>
+            <textoffsetx>30</textoffsetx>
+            <textcolor>$PARAM[fg]_90</textcolor>
+            <texturefocus>$PARAM[fill]_focused</texturefocus>
+            <texturenofocus>$PARAM[fill]</texturenofocus>
+            <texturecolormask>buttons/colorpicker.png</texturecolormask>
+            <colorwidth>84</colorwidth>
+            <colorheight>24</colorheight>
+        </definition>
+    </include>
 </includes>
