@@ -10,7 +10,7 @@
                 <datafile>generator/data/setup/powermenu_item.xml</datafile>
                 <condition>{item_disabled}!=True</condition>
                 <condition>{item_label}!=</condition>
-                <value name="parts_additional">&lt;onclick condition="{item_path}==Reboot"&gt;System.Exec(&quot;/sbin/reboot -f&quot;)&lt;/onclick&gt;&lt;onclick condition="{item_path}==RebootToAndroid"&gt;System.Exec(&quot;/bin/sh -c '/usr/sbin/rebootfromnand; sync; /sbin/reboot -f'&quot;)&lt;/onclick&gt;&lt;onclick&gt;Dialog.Close(1170,true)&lt;/onclick&gt;</value>
+                <value name="parts_additional">&lt;onclick condition="String.IsEqual({item_path},Reboot)"&gt;System.Exec(&quot;/sbin/reboot -f&quot;)&lt;/onclick&gt;&lt;onclick condition="String.IsEqual({item_path},RebootToAndroid)"&gt;System.Exec(&quot;/bin/sh -c '/usr/sbin/rebootfromnand; sync; /sbin/reboot -f'&quot;)&lt;/onclick&gt;&lt;onclick&gt;Dialog.Close(1170,true)&lt;/onclick&gt;</value>
             </item>
         </items>
     </value>
