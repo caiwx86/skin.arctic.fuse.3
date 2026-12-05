@@ -20,7 +20,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       SKIN_ID: skin.arctic.fuse.3
-      HELPER_ADDONS: script.aio.reboot
+      HELPER_ADDONS: script.aio.reboot script.aio.osd
     steps:
       - name: Checkout
         uses: actions/checkout@v4

@@ -3,6 +3,8 @@
 
     <defaultcontrol always="true">6006</defaultcontrol>
 
+    <onunload>ClearProperty(AIO.StreamFocus,Home)</onunload>
+
     <controls>
 
         <control type="group">

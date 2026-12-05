@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="script.aio.osd" name="AIO OSD Focus" version="1.0.0" provider-name="avdvplus">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0" />
+    </requires>
+    <extension point="xbmc.python.script" library="default.py" />
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_gb">Focus the current audio/subtitle stream when the OSD stream panel opens</summary>
+        <summary lang="zh_cn">打开 OSD 音频/字幕面板时把已勾选的流定位到可见位置</summary>
+        <description lang="en_gb">Moves the OSD stream list to the current stream without a visible scroll.</description>
+        <description lang="zh_cn">打开面板前根据当前音轨/字幕索引设置窗口属性，供皮肤列表定位使用。</description>
+        <platform>all</platform>
+    </extension>
+</addon>

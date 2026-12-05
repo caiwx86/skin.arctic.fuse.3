@@ -281,6 +281,8 @@
             </control>
 
             <include content="List_Core">
+                <!-- Current stream position set by script.aio.osd; empty when five or fewer streams -->
+                <focusposition>$INFO[Window(Home).Property(AIO.StreamFocus)]</focusposition>
                 <param name="orientation">vertical</param>
                 <param name="id">$PARAM[id]</param>
                 <param name="item_w">osd_streamrow_w</param>

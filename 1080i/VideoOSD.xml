@@ -134,8 +134,8 @@
                         <control type="button" id="6006">
                             <include>Defs_OSD_Button</include>
                             <label>$INFO[VideoPlayer.AudioLanguage,[UPPERCASE],[/UPPERCASE]]</label>
-                            <onup>ActivateWindow(1146)</onup>
-                            <onfocus>ActivateWindow(1146)</onfocus>
+                            <onup>RunScript(script.aio.osd,audio)</onup>
+                            <onfocus>RunScript(script.aio.osd,audio)</onfocus>
                             <onclick>ActivateWindow(osdaudiosettings)</onclick>
                         </control>
                         <include content="OSD_Button_Icon_Overlay">
@@ -150,8 +150,8 @@
                         <control type="button" id="6007">
                             <include>Defs_OSD_Button</include>
                             <label>$VAR[Label_OSD_SubtitlesLanguage]</label>
-                            <onup>ActivateWindow(1147)</onup>
-                            <onfocus>ActivateWindow(1147)</onfocus>
+                            <onup>RunScript(script.aio.osd,subtitle)</onup>
+                            <onfocus>RunScript(script.aio.osd,subtitle)</onfocus>
                             <onclick>ActivateWindow(osdsubtitlesettings)</onclick>
                         </control>
                         <include content="OSD_Button_Icon_Overlay">
