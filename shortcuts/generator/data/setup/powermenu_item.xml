@@ -52,6 +52,15 @@
         </rule>
     </rules>
     <rules name="item_closemenu_command">
+        <!-- Kodi executes only the first unconditional onclick, so power actions take its place -->
+        <rule>
+            <condition>{item_path}==Reboot</condition>
+            <value>System.Exec("/sbin/reboot -f")</value>
+        </rule>
+        <rule>
+            <condition>{item_path}==RebootToAndroid</condition>
+            <value>System.Exec("/bin/sh -c '/usr/sbin/rebootfromnand; sync; /sbin/reboot -f'")</value>
+        </rule>
         <rule>
             <condition>{item_path}!=Custom_Submenu</condition>
             <value>Dialog.Close(1181,true)</value>
