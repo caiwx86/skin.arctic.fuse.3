@@ -1371,13 +1371,13 @@
             "link": "true"
         },
         {
-            "name": "Log-off",
+            "name": "$LOCALIZE[32407]",
             "path": "System.LogOff",
             "icon": "special://skin/extras/icons/logout.png",
             "link": "true"
         },
         {
-            "name": "Quit",
+            "name": "$LOCALIZE[32406]",
             "path": "Quit",
             "icon": "special://skin/extras/icons/right-to-bracket.png",
             "link": "true"
@@ -1389,38 +1389,38 @@
             "link": "true"
         },
         {
-            "name": "Power",
+            "name": "$LOCALIZE[32402]",
             "path": "Powerdown",
             "icon": "special://skin/extras/icons/power.png",
             "link": "true"
         },
         {
-            "name": "Minimise",
+            "name": "$LOCALIZE[32403]",
             "path": "Minimize",
             "icon": "special://skin/extras/icons/minimize.png",
             "link": "true"
         },
         {
-            "name": "Reboot",
+            "name": "$LOCALIZE[32400]",
             "path": "Reboot",
             "icon": "special://skin/extras/icons/recycle.png",
             "link": "true"
         },
         {
-            "name": "Reboot to Android",
+            "name": "$LOCALIZE[32401]",
             "path": "RebootToAndroid",
             "icon": "special://skin/extras/icons/recycle.png",
             "link": "true",
             "rule": "System.Platform.Linux"
         },
         {
-            "name": "Reload Skin",
+            "name": "$LOCALIZE[32404]",
             "path": "ReloadSkin",
             "icon": "special://skin/extras/icons/rotate.png",
             "link": "true"
         },
         {
-            "name": "Suspend",
+            "name": "$LOCALIZE[32405]",
             "path": "Suspend",
             "icon": "special://skin/extras/icons/bed.png",
             "link": "true"
