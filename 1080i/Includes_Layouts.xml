@@ -2291,41 +2291,37 @@
                     <param name="use_label2">$PARAM[use_label2]</param>
                 </include>
 
+                <!-- Title below the poster (does not cover the artwork) -->
+                <control type="label">
+                    <top>312</top>
+                    <left>2</left>
+                    <right>8</right>
+                    <height>34</height>
+                    <align>center</align>
+                    <aligny>center</aligny>
+                    <font>font_small</font>
+                    <textcolor>main_fg_90</textcolor>
+                    <scroll>true</scroll>
+                    <label>$INFO[ListItem.Label]</label>
+                    <visible>![$PARAM[detailed]]</visible>
+                </control>
                 <control type="group">
                     <include content="Object_ContentBanner" condition="$PARAM[indicator]">
                     </include>
                     <include content="Object_TraktOverlays" condition="$PARAM[indicator] + [Skin.HasSetting(Indicator.TraktWatchlist) | Skin.HasSetting(Indicator.TraktFavourites)]">
                     </include>
-                    <include condition="!$PARAM[selected] + $PARAM[indicator]" content="Object_Indicator">
+                    <include condition="$PARAM[indicator]" content="Object_Indicator">
                         <param name="affix">$PARAM[affix]</param>
+                        <param name="bottom_right">true</param>
                     </include>
                     <include content="Object_SelectBox" condition="$PARAM[selected]">
                         <visible>!String.IsEmpty(ListItem.Art(poster))</visible>
                         <param name="affix">$PARAM[affix]</param>
-                        <param name="indicator">$PARAM[indicator]</param>
+                        <param name="indicator">false</param>
                         <param name="focusbounce">true</param>
                     </include>
                 </control>
 
-                <!-- Title overlay on the poster bottom (guaranteed visible) -->
-                <control type="image">
-                    <bottom>6</bottom>
-                    <height>30</height>
-                    <texture colordiffuse="B3000000">common/white.png</texture>
-                    <visible>![$PARAM[detailed]]</visible>
-                </control>
-                <control type="label">
-                    <bottom>8</bottom>
-                    <height>28</height>
-                    <left>6</left>
-                    <right>6</right>
-                    <align>center</align>
-                    <aligny>center</aligny>
-                    <font>font_small</font>
-                    <textcolor>main_fg_90</textcolor>
-                    <label>$INFO[ListItem.Label]</label>
-                    <visible>![$PARAM[detailed]]</visible>
-                </control>
 </control></definition>
     </include>
 
