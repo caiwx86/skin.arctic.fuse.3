@@ -29,6 +29,8 @@
     <variable name="Action_DialogInfo_PlayMedia">
         <!-- Play FileNameAndPath -->
         <value condition="!String.IsEmpty(ListItem.FileNameAndPath) + !$EXP[Exp_IsFolder]">RunScript(plugin.video.themoviedb.helper,close_dialog=1190,"playmedia=$INFO[ListItem.FileNameAndPath]")</value>
+        <!-- Library movies: play by DB id so a smart-playlist ?xsp= wrapper never gets opened as a file -->
+        <value condition="String.IsEmpty(ListItem.FileNameAndPath) + !$EXP[Exp_IsFolder] + !String.IsEmpty(ListItem.DBID) + String.IsEqual(ListItem.DBType,movie)">RunScript(plugin.video.themoviedb.helper,close_dialog=1190,"playmedia=videodb://movies/titles/$INFO[ListItem.DBID]")</value>
 
         <!-- Browse Folder -->
         <value condition="$EXP[Exp_IsFolder] + Window.IsVisible(videos)">RunScript(plugin.video.themoviedb.helper,close_dialog=1190,"call_update=$INFO[ListItem.FolderPath]")</value>
