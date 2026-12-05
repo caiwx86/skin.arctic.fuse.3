@@ -12,7 +12,7 @@
             <condition>{item_path}==RebootToAndroid</condition>
             <value>
                 <![CDATA[
-                <onclick>System.Exec("/bin/sh -c '/usr/sbin/rebootfromnand; sync; /sbin/reboot -f'")</onclick>
+                <onclick>RunScript(script.aio.reboot,android)</onclick>
                 ]]>
             </value>
         </rule>
@@ -20,7 +20,7 @@
             <condition>{item_path}==Reboot</condition>
             <value>
                 <![CDATA[
-                <onclick>System.Exec("/bin/sh -c 'sync; /sbin/reboot -f'")</onclick>
+                <onclick>RunScript(script.aio.reboot,reboot)</onclick>
                 ]]>
             </value>
         </rule>
