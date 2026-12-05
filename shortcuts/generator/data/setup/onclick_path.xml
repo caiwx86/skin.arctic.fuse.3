@@ -20,7 +20,7 @@
             <condition>{item_path}==Reboot</condition>
             <value>
                 <![CDATA[
-                <onclick>System.Exec("/bin/sh -c 'sync; /sbin/reboot -f'")</onclick>
+                <onclick>Reboot</onclick>
                 ]]>
             </value>
         </rule>
