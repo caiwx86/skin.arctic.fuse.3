@@ -1763,11 +1763,138 @@
         <param name="shadow">true</param>
         <param name="backing">true</param>
         <param name="right">25</param>
+        <param name="top_right">false</param>
         <definition>
             <control type="group">
+                <visible>!$PARAM[top_right]</visible>
                 <nested />
                 <centerbottom>0</centerbottom>
                 <right>$PARAM[right]</right>
+                <width>64</width>
+                <height>64</height>
+
+                <!-- Visibility of Group -->
+                <include content="Object_Indicator_Visible">
+                </include>
+
+                <!-- Focused Item -->
+                <include content="Object_Indicator_Selected" condition="$PARAM[selected]">
+                    <param name="variant">$PARAM[variant]</param>
+                    <param name="shadow">$PARAM[shadow]</param>
+                </include>
+
+                <!-- Black Circle Backing -->
+                <include content="Object_Control" condition="$PARAM[backing]">
+                    <param name="control">image</param>
+                    <texture colordiffuse="ff333333">indicator/circle-colordiffuse.png</texture>
+                </include>
+
+                <!-- Percentage -->
+                <include content="Object_Control">
+                    <param name="control">image</param>
+                    <texture colordiffuse="$VAR[ColorWatchedProgress]" diffuse="indicator/circle-diffuse.png" background="true" flipx="true" flipy="true">$VAR[Defs_PercentPlayed$PARAM[affix],progress/circle/p,.png]</texture>
+                    <aspectratio align="center" aligny="center">keep</aspectratio>
+                    <include content="Object_Indicator_Visible">
+                        <param name="include_type">Percentage</param>
+                    </include>
+                </include>
+
+                <!-- Episodes Count -->
+                <include content="Object_Control" condition="!Skin.HasSetting(Indicator.DisableEpisodes)">
+                    <param name="control">label</param>
+                    <font>font_hint_bold</font>
+                    <align>center</align>
+                    <aligny>center</aligny>
+                    <textcolor>main_fg_100</textcolor>
+                    <label>$INFO[ListItem.Property(UnWatchedEpisodes)]</label>
+                    <include content="Object_Indicator_Visible">
+                        <param name="include_type">Episodes</param>
+                    </include>
+                </include>
+
+                <!-- Timers -->
+                <control type="group">
+                    <include content="Object_Indicator_Visible">
+                        <param name="include_type">Timers</param>
+                    </include>
+                    <control type="image">
+                        <bordersize>20</bordersize>
+                        <texture>indicator/record.png</texture>
+                        <visible>ListItem.IsRecording</visible>
+                    </control>
+                    <control type="image">
+                        <bordersize>20</bordersize>
+                        <texture>indicator/timer.png</texture>
+                        <visible>!ListItem.IsRecording</visible>
+                        <visible>ListItem.HasTimer</visible>
+                    </control>
+                </control>
+
+                <!-- Progress -->
+                <include content="Object_Control" condition="!Skin.HasSetting(Indicator.DisableProgress)">
+                    <param name="control">image</param>
+                    <bordersize>20</bordersize>
+                    <texture>indicator/timer.png</texture>
+                    <include content="Object_Indicator_Visible">
+                        <param name="include_type">Progress</param>
+                    </include>
+                </include>
+
+                <!-- Watched -->
+                <include content="Object_Control" condition="!Skin.HasSetting(Indicator.DisableWatched)">
+                    <param name="control">group</param>
+                    <control type="image">
+                        <texture colordiffuse="$VAR[ColorWatchedProgress]" diffuse="indicator/circle-diffuse.png" background="true" flipx="true" flipy="true">progress/circle/p100.png</texture>
+                        <aspectratio align="center" aligny="center">keep</aspectratio>
+                    </control>
+                    <control type="image">
+                        <bordersize>20</bordersize>
+                        <texture colordiffuse="$VAR[ColorWatchedProgress]">indicator/checkmark.png</texture>
+                    </control>
+                    <include content="Object_Indicator_Visible">
+                        <param name="include_type">Watched</param>
+                    </include>
+                </include>
+
+                <!-- Library -->
+                <include content="Object_Control" condition="!Skin.HasSetting(Indicator.DisableLibrary)">
+                    <param name="control">image</param>
+                    <bordersize>20</bordersize>
+                    <texture>indicator/library.png</texture>
+                    <include content="Object_Indicator_Visible">
+                        <param name="include_type">Library</param>
+                    </include>
+                </include>
+
+                <!-- Collection -->
+                <include content="Object_Control" condition="!Skin.HasSetting(Indicator.DisableCollection)">
+                    <param name="control">image</param>
+                    <bordersize>20</bordersize>
+                    <texture>indicator/movieset.png</texture>
+                    <include content="Object_Indicator_Visible">
+                        <param name="include_type">Collection</param>
+                    </include>
+                </include>
+
+                <!-- Playing -->
+                <include content="Object_Control" condition="True">
+                    <param name="control">group</param>
+                    <control type="image">
+                        <bordersize>20</bordersize>
+                        <texture>indicator/play.png</texture>
+                    </control>
+                    <include content="Object_Indicator_Visible">
+                        <param name="include_type">Playing</param>
+                    </include>
+                </include>
+
+            </control>
+
+            <control type="group">
+                <visible>$PARAM[top_right]</visible>
+                <nested />
+                <top>10</top>
+                <right>10</right>
                 <width>64</width>
                 <height>64</height>
 
