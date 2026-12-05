@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="script.aio.reboot" name="AIO Reboot (forced)" version="1.0.0" provider-name="caiwx86">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0" />
+    </requires>
+    <extension point="xbmc.python.script" library="default.py" />
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">Forced reboot helper for CoreELEC</summary>
+        <summary lang="zh_CN">CoreELEC 强制重启助手</summary>
+        <description lang="en_GB">Reboot immediately with "reboot -f" (no Kodi shutdown delay). Also switches to Android by running /usr/sbin/rebootfromnand first, as used by the skin power menu.</description>
+        <description lang="zh_CN">跳过 Kodi 关停流程，直接执行 reboot -f 立即重启；Android 模式会先运行 /usr/sbin/rebootfromnand 再强制重启，供皮肤电源菜单调用。</description>
+        <platform>linux</platform>
+        <license>GPL-2.0-only</license>
+        <source>https://github.com/caiwx86/skin.arctic.fuse.3</source>
+    </extension>
+</addon>
