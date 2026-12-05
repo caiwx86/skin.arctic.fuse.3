@@ -1,8 +1,9 @@
-<addon id="skin.arctic.fuse.3" name="Arctic Fuse 3 (avdvplus/p3i)" provider-name="jurialmunkey, jamal2362, signde" version="74.9.10">
+<addon id="skin.arctic.fuse.3" name="Arctic Fuse 3 (avdvplus/p3i)" provider-name="jurialmunkey, jamal2362, signde" version="74.9.12">
     <requires>
         <import addon="xbmc.gui" version="5.17.0" />
 
         <import addon="script.aio.reboot" version="1.0.0" />
+        <import addon="script.aio.osd" version="1.0.5" />
         <import addon="script.skinvariables" version="2.3.12" />
         <import addon="script.texturemaker" version="0.2.9" />
         <import addon="plugin.video.themoviedb.helper" version="6.22.2" />
