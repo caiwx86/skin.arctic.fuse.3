@@ -703,8 +703,66 @@
                         <param name="listitem">$PARAM[listitem]</param>
                     </include>
 
-                    <!-- Star Rating -->
-                    <include content="Info_Line_StarRating" condition="!Skin.HasSetting(InfoTags.DisableStarRating)">
+                    <!-- Douban rating from the forked TMDbHelper ratings providers -->
+                    <control type="button">
+                        <visible>![Window.IsActive(VideoFullScreen.xml)] + !String.IsEmpty(Window(Home).Property(TMDbHelper.ListItem.douban_rating))</visible>
+                        <include>Dimension_Info_Line_Pillbox</include>
+                        <width min="60">auto</width>
+                        <texturefocus colordiffuse="$PARAM[colordiffuse]_90" border="4">flags/blank.png</texturefocus>
+                        <texturenofocus colordiffuse="$PARAM[colordiffuse]_90" border="4">flags/blank.png</texturenofocus>
+                        <align>center</align>
+                        <textoffsety>info_tag_offset_y</textoffsety>
+                        <textoffsetx>10</textoffsetx>
+                        <aligny>top</aligny>
+                        <font>font_infotag_bold</font>
+                        <textcolor>ff2a2a2a</textcolor>
+                        <label>豆瓣 $INFO[Window(Home).Property(TMDbHelper.ListItem.douban_rating)]</label>
+                    </control>
+                    <control type="button">
+                        <visible>![Window.IsActive(VideoFullScreen.xml)] + !String.IsEmpty(Window(Home).Property(TMDbHelper.ListItem.comma_douban_votes))</visible>
+                        <include>Dimension_Info_Line_Pillbox</include>
+                        <width min="60">auto</width>
+                        <texturefocus colordiffuse="$PARAM[colordiffuse]_90" border="4">flags/blank.png</texturefocus>
+                        <texturenofocus colordiffuse="$PARAM[colordiffuse]_90" border="4">flags/blank.png</texturenofocus>
+                        <align>center</align>
+                        <textoffsety>info_tag_offset_y</textoffsety>
+                        <textoffsetx>10</textoffsetx>
+                        <aligny>top</aligny>
+                        <font>font_infotag_bold</font>
+                        <textcolor>ff2a2a2a</textcolor>
+                        <label>$INFO[Window(Home).Property(TMDbHelper.ListItem.comma_douban_votes)]人评价</label>
+                    </control>
+                    <control type="button">
+                        <visible>Window.IsActive(VideoFullScreen.xml) + !String.IsEmpty(Window(Home).Property(TMDbHelper.Player.douban_rating))</visible>
+                        <include>Dimension_Info_Line_Pillbox</include>
+                        <width min="60">auto</width>
+                        <texturefocus colordiffuse="$PARAM[colordiffuse]_90" border="4">flags/blank.png</texturefocus>
+                        <texturenofocus colordiffuse="$PARAM[colordiffuse]_90" border="4">flags/blank.png</texturenofocus>
+                        <align>center</align>
+                        <textoffsety>info_tag_offset_y</textoffsety>
+                        <textoffsetx>10</textoffsetx>
+                        <aligny>top</aligny>
+                        <font>font_infotag_bold</font>
+                        <textcolor>ff2a2a2a</textcolor>
+                        <label>豆瓣 $INFO[Window(Home).Property(TMDbHelper.Player.douban_rating)]</label>
+                    </control>
+                    <control type="button">
+                        <visible>Window.IsActive(VideoFullScreen.xml) + !String.IsEmpty(Window(Home).Property(TMDbHelper.Player.comma_douban_votes))</visible>
+                        <include>Dimension_Info_Line_Pillbox</include>
+                        <width min="60">auto</width>
+                        <texturefocus colordiffuse="$PARAM[colordiffuse]_90" border="4">flags/blank.png</texturefocus>
+                        <texturenofocus colordiffuse="$PARAM[colordiffuse]_90" border="4">flags/blank.png</texturenofocus>
+                        <align>center</align>
+                        <textoffsety>info_tag_offset_y</textoffsety>
+                        <textoffsetx>10</textoffsetx>
+                        <aligny>top</aligny>
+                        <font>font_infotag_bold</font>
+                        <textcolor>ff2a2a2a</textcolor>
+                        <label>$INFO[Window(Home).Property(TMDbHelper.Player.comma_douban_votes)]人评价</label>
+                    </control>
+
+                    <!-- Star Rating (fallback when no Douban rating is available) -->
+                    <include content="Info_Line_StarRating" condition="!Skin.HasSetting(InfoTags.DisableStarRating) + String.IsEmpty(Window(Home).Property(TMDbHelper.ListItem.douban_rating)) + String.IsEmpty(Window(Home).Property(TMDbHelper.Player.douban_rating)) + !String.IsEmpty($PARAM[container]$PARAM[listitem].Rating) + !String.IsEqual($PARAM[container]$PARAM[listitem].Rating,0)">
                         <param name="colordiffuse">$PARAM[colordiffuse]</param>
                         <param name="rating">$PARAM[container]$PARAM[listitem].Rating</param>
                         <param name="visible">!String.IsEmpty($PARAM[container]$PARAM[listitem].Rating) + String.IsEmpty($PARAM[container]$PARAM[listitem].UserRating)</param>
@@ -796,8 +854,66 @@
                         <width>20</width>
                     </control>
 
-                    <!-- Star Rating -->
-                    <include content="Info_Line_StarRating" condition="!Skin.HasSetting(InfoTags.DisableStarRating)">
+                    <!-- Douban rating from the forked TMDbHelper ratings providers -->
+                    <control type="button">
+                        <visible>![Window.IsActive(VideoFullScreen.xml)] + !String.IsEmpty(Window(Home).Property(TMDbHelper.ListItem.douban_rating))</visible>
+                        <include>Dimension_Info_Line_Pillbox</include>
+                        <width min="60">auto</width>
+                        <texturefocus colordiffuse="$PARAM[colordiffuse]_90" border="4">flags/blank.png</texturefocus>
+                        <texturenofocus colordiffuse="$PARAM[colordiffuse]_90" border="4">flags/blank.png</texturenofocus>
+                        <align>center</align>
+                        <textoffsety>info_tag_offset_y</textoffsety>
+                        <textoffsetx>10</textoffsetx>
+                        <aligny>top</aligny>
+                        <font>font_infotag_bold</font>
+                        <textcolor>ff2a2a2a</textcolor>
+                        <label>豆瓣 $INFO[Window(Home).Property(TMDbHelper.ListItem.douban_rating)]</label>
+                    </control>
+                    <control type="button">
+                        <visible>![Window.IsActive(VideoFullScreen.xml)] + !String.IsEmpty(Window(Home).Property(TMDbHelper.ListItem.comma_douban_votes))</visible>
+                        <include>Dimension_Info_Line_Pillbox</include>
+                        <width min="60">auto</width>
+                        <texturefocus colordiffuse="$PARAM[colordiffuse]_90" border="4">flags/blank.png</texturefocus>
+                        <texturenofocus colordiffuse="$PARAM[colordiffuse]_90" border="4">flags/blank.png</texturenofocus>
+                        <align>center</align>
+                        <textoffsety>info_tag_offset_y</textoffsety>
+                        <textoffsetx>10</textoffsetx>
+                        <aligny>top</aligny>
+                        <font>font_infotag_bold</font>
+                        <textcolor>ff2a2a2a</textcolor>
+                        <label>$INFO[Window(Home).Property(TMDbHelper.ListItem.comma_douban_votes)]人评价</label>
+                    </control>
+                    <control type="button">
+                        <visible>Window.IsActive(VideoFullScreen.xml) + !String.IsEmpty(Window(Home).Property(TMDbHelper.Player.douban_rating))</visible>
+                        <include>Dimension_Info_Line_Pillbox</include>
+                        <width min="60">auto</width>
+                        <texturefocus colordiffuse="$PARAM[colordiffuse]_90" border="4">flags/blank.png</texturefocus>
+                        <texturenofocus colordiffuse="$PARAM[colordiffuse]_90" border="4">flags/blank.png</texturenofocus>
+                        <align>center</align>
+                        <textoffsety>info_tag_offset_y</textoffsety>
+                        <textoffsetx>10</textoffsetx>
+                        <aligny>top</aligny>
+                        <font>font_infotag_bold</font>
+                        <textcolor>ff2a2a2a</textcolor>
+                        <label>豆瓣 $INFO[Window(Home).Property(TMDbHelper.Player.douban_rating)]</label>
+                    </control>
+                    <control type="button">
+                        <visible>Window.IsActive(VideoFullScreen.xml) + !String.IsEmpty(Window(Home).Property(TMDbHelper.Player.comma_douban_votes))</visible>
+                        <include>Dimension_Info_Line_Pillbox</include>
+                        <width min="60">auto</width>
+                        <texturefocus colordiffuse="$PARAM[colordiffuse]_90" border="4">flags/blank.png</texturefocus>
+                        <texturenofocus colordiffuse="$PARAM[colordiffuse]_90" border="4">flags/blank.png</texturenofocus>
+                        <align>center</align>
+                        <textoffsety>info_tag_offset_y</textoffsety>
+                        <textoffsetx>10</textoffsetx>
+                        <aligny>top</aligny>
+                        <font>font_infotag_bold</font>
+                        <textcolor>ff2a2a2a</textcolor>
+                        <label>$INFO[Window(Home).Property(TMDbHelper.Player.comma_douban_votes)]人评价</label>
+                    </control>
+
+                    <!-- Star Rating (fallback when no Douban rating is available) -->
+                    <include content="Info_Line_StarRating" condition="!Skin.HasSetting(InfoTags.DisableStarRating) + String.IsEmpty(Window(Home).Property(TMDbHelper.ListItem.douban_rating)) + String.IsEmpty(Window(Home).Property(TMDbHelper.Player.douban_rating)) + !String.IsEmpty($PARAM[container]$PARAM[listitem].UserRating) + !String.IsEqual($PARAM[container]$PARAM[listitem].UserRating,0)">
                         <param name="colordiffuse">$PARAM[colordiffuse]</param>
                         <param name="rating">$PARAM[container]$PARAM[listitem].Rating</param>
                         <param name="divider_visible">!Skin.HasSetting(Footer.EnableCodecs)</param>
