@@ -4472,6 +4472,7 @@ msgstr ""
 
 msgctxt "#32067"
 msgid "L5 Active Offsets Top-Bottom"
+msgstr ""
 
 msgctxt "#32068"
 msgid "L5 Active Offsets Left-Right"
@@ -4581,3 +4582,44 @@ msgstr ""
 msgctxt "#32094"
 msgid "Show theater splash when play begin or when audio changes"
 msgstr ""
+
+#: skin
+msgctxt "#32400"
+msgid "Reboot"
+msgstr "Reboot"
+
+#: skin
+msgctxt "#32401"
+msgid "Reboot to Android"
+msgstr "Reboot to Android"
+
+#: skin
+msgctxt "#32402"
+msgid "Power"
+msgstr "Power"
+
+#: skin
+msgctxt "#32403"
+msgid "Minimise"
+msgstr "Minimise"
+
+#: skin
+msgctxt "#32404"
+msgid "Reload Skin"
+msgstr "Reload Skin"
+
+#: skin
+msgctxt "#32405"
+msgid "Suspend"
+msgstr "Suspend"
+
+#: skin
+msgctxt "#32406"
+msgid "Quit"
+msgstr "Quit"
+
+#: skin
+msgctxt "#32407"
+msgid "Log-off"
+msgstr "Log-off"
+

@@ -4874,3 +4874,43 @@ msgctxt "#32067"
 msgid "L5 Active Offsets Top-Bottom"
 msgstr "L5 有效偏移 上-下"
 
+#: skin
+msgctxt "#32400"
+msgid "Reboot"
+msgstr "重启"
+
+#: skin
+msgctxt "#32401"
+msgid "Reboot to Android"
+msgstr "重启到 Android"
+
+#: skin
+msgctxt "#32402"
+msgid "Power"
+msgstr "关机"
+
+#: skin
+msgctxt "#32403"
+msgid "Minimise"
+msgstr "最小化"
+
+#: skin
+msgctxt "#32404"
+msgid "Reload Skin"
+msgstr "重载皮肤"
+
+#: skin
+msgctxt "#32405"
+msgid "Suspend"
+msgstr "挂起"
+
+#: skin
+msgctxt "#32406"
+msgid "Quit"
+msgstr "退出"
+
+#: skin
+msgctxt "#32407"
+msgid "Log-off"
+msgstr "注销"
+
