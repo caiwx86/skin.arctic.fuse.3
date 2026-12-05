@@ -1043,9 +1043,11 @@
         <param name="visible">true</param>
         <param name="tags">false</param>
         <param name="divider_visible">true</param>
+        <!-- A rating of 0/0.0 (or none) has no stars to draw, so the pill/divider would render blank -->
+        <param name="rating_valid">!String.IsEmpty($PARAM[rating]) + !String.IsEqual($PARAM[rating],0) + !String.IsEqual($PARAM[rating],0.0)</param>
         <definition>
             <include content="Info_Line_Divider" condition="!$PARAM[tags] + !Skin.HasSetting(Info.EnablePillboxStyle)">
-                <param name="visible">$PARAM[visible] + [$PARAM[divider_visible]]</param>
+                <param name="visible">$PARAM[visible] + [$PARAM[divider_visible]] + $PARAM[rating_valid]</param>
             </include>
             <include content="Info_StarRating" condition="!$PARAM[tags] + !Skin.HasSetting(Info.EnablePillboxStyle)">
                 <param name="colordiffuse">$PARAM[colordiffuse]_90</param>
@@ -1055,12 +1057,12 @@
                 <width>144</width>
                 <centertop>50%</centertop>
                 <itemgap>-16</itemgap>
-                <visible>$PARAM[visible]</visible>
+                <visible>$PARAM[visible] + $PARAM[rating_valid]</visible>
             </include>
             <include content="Info_Line_Pill_Box" condition="$PARAM[tags] + !Skin.HasSetting(Info.EnablePillboxStyle)">
                 <param name="colordiffuse">$PARAM[colordiffuse]</param>
                 <width>140</width>
-                <visible>$PARAM[visible]</visible>
+                <visible>$PARAM[visible] + $PARAM[rating_valid]</visible>
                 <include content="Info_StarRating">
                     <param name="colordiffuse">ff1a1a1a</param>
                     <param name="rating">$PARAM[rating]</param>
@@ -1073,7 +1075,7 @@
                 </include>
             </include>
             <control type="group">
-                <visible>$PARAM[visible]</visible>
+                <visible>$PARAM[visible] + $PARAM[rating_valid]</visible>
                 <visible>Skin.HasSetting(Info.EnablePillboxStyle)</visible>
                 <width>155</width>
                 <include>Dimension_Info_Line_Pillbox</include>
