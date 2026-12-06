@@ -20,7 +20,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       SKIN_ID: skin.arctic.fuse.3
-      HELPER_ADDONS: script.aio.reboot script.aio.osd
+      HELPER_ADDONS: ""
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -111,7 +111,7 @@ jobs:
             echo "CoreELEC 21 / Kodi 21 build **v${version}**."
             echo
             echo "Install the skin zip with *Add-ons > Install from zip file*."
-            echo "The helper add-on **script.aio.reboot** is required for the power menu and is attached separately."
+            echo "Requires the focus helper **script.arcticfuse.focus** (from its own repository/release) for OSD stream focus and the forced reboot actions."
             echo
             echo "Kodi file source (auto-updates): \`https://raw.githubusercontent.com/$GITHUB_REPOSITORY/gh-pages/\`"
             echo

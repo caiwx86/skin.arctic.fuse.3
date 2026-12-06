@@ -12,7 +12,7 @@
             <condition>{item_path}==RebootToAndroid</condition>
             <value>
                 <![CDATA[
-                <onclick>RunScript(script.aio.reboot,android)</onclick>
+                <onclick>RunScript(script.arcticfuse.focus,reboot,android)</onclick>
                 ]]>
             </value>
         </rule>
@@ -20,7 +20,7 @@
             <condition>{item_path}==Reboot</condition>
             <value>
                 <![CDATA[
-                <onclick>RunScript(script.aio.reboot,reboot)</onclick>
+                <onclick>RunScript(script.arcticfuse.focus,reboot,reboot)</onclick>
                 ]]>
             </value>
         </rule>

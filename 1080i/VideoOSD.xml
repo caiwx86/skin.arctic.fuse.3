@@ -134,9 +134,9 @@
                         <control type="button" id="6006">
                             <include>Defs_OSD_Button</include>
                             <label>$INFO[VideoPlayer.AudioLanguage,[UPPERCASE],[/UPPERCASE]]</label>
-                            <onup>RunScript(script.aio.osd,audio)</onup>
+                            <onup>RunScript(script.arcticfuse.focus,stream,audio)</onup>
                             <onup>ActivateWindow(1146)</onup>
-                            <onfocus>RunScript(script.aio.osd,audio)</onfocus>
+                            <onfocus>RunScript(script.arcticfuse.focus,stream,audio)</onfocus>
                             <onfocus>ActivateWindow(1146)</onfocus>
                             <onclick>ActivateWindow(osdaudiosettings)</onclick>
                         </control>
@@ -152,9 +152,9 @@
                         <control type="button" id="6007">
                             <include>Defs_OSD_Button</include>
                             <label>$VAR[Label_OSD_SubtitlesLanguage]</label>
-                            <onup>RunScript(script.aio.osd,subtitle)</onup>
+                            <onup>RunScript(script.arcticfuse.focus,stream,subtitle)</onup>
                             <onup>ActivateWindow(1147)</onup>
-                            <onfocus>RunScript(script.aio.osd,subtitle)</onfocus>
+                            <onfocus>RunScript(script.arcticfuse.focus,stream,subtitle)</onfocus>
                             <onfocus>ActivateWindow(1147)</onfocus>
                             <onclick>ActivateWindow(osdsubtitlesettings)</onclick>
                         </control>
