@@ -315,6 +315,54 @@
         </definition>
     </include>
 
+    <include name="OSD_Danmaku_Row">
+        <param name="id">8491</param>
+        <definition>
+            <visible>!Window.IsVisible(DialogSettings.xml) + !$EXP[Exp_OSD_DialogSelect] + !$EXP[Exp_OSD_DialogSubtitles]</visible>
+            <include>Animation_SlideIn_Dialog</include>
+            <control type="group">
+                <include content="OSD_Stream_ListSlide">
+                    <param name="id">$PARAM[id]</param>
+                </include>
+                <include content="DialogSettings_OSD_Heading">
+                    <param name="list">$PARAM[id]</param>
+                </include>
+            </control>
+            <include content="List_Core">
+                <param name="orientation">vertical</param>
+                <param name="id">$PARAM[id]</param>
+                <param name="item_w">osd_streamrow_w</param>
+                <param name="item_h">osd_streamrow_h</param>
+                <param name="itemlayout_w">osd_streamrow_w</param>
+                <param name="itemlayout_h">osd_streamrow_h</param>
+                <param name="itemlayout_include">Layout_StreamRow</param>
+                <param name="offset_x">0</param>
+                <param name="offset_y">0</param>
+                <param name="misc">true</param>
+                <param name="preloaditems">0</param>
+                <right>-40</right>
+                <width>osd_streamrow_w</width>
+                <top>180</top>
+                <height>400</height>
+                <pagecontrol>61</pagecontrol>
+                <onleft>noop</onleft>
+                <onright>noop</onright>
+                <onup>noop</onup>
+                <ondown>6011</ondown>
+                <content>plugin://service.misaka.danmaku/settings</content>
+                <onclick>RunScript(service.misaka.danmaku,osdcmd,$INFO[ListItem.Property(cmd)])</onclick>
+                <onclick>Container.Refresh</onclick>
+                <nested />
+            </include>
+            <include content="DialogSettings_OSD_Scrollbar">
+                <top>180</top>
+                <bottom>500</bottom>
+                <centerright>-60</centerright>
+                <onleft>$PARAM[id]</onleft>
+            </include>
+        </definition>
+    </include>
+
     <!-- Kept out of the list's group with no Visible animation, so it stays put when a slider opens and the slider shows the same spotlight in its place -->
     <include name="OSD_Stream_Spotlight">
         <control type="group">
