@@ -2,6 +2,7 @@
 <window type="dialog" id="1162">
     <defaultcontrol always="true">7011</defaultcontrol>
     <onload>CancelAlarm(osd_timeout,true)</onload>
+    <onunload condition="Player.HasVideo">ActivateWindow(VideoOSD)</onunload>
     <controls>
         <control type="group">
             <include>Animation_SlideIn_Dialog</include>
