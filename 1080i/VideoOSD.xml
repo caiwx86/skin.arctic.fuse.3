@@ -139,7 +139,6 @@
                             <include>Defs_OSD_Button</include>
                             <onleft>6011</onleft>
                             <onup>ActivateWindow(1145)</onup>
-                            <onfocus>ActivateWindow(1145)</onfocus>
                             <onclick>$VAR[Action_OSD_WikiInfo]</onclick>
                         </control>
                         <include content="OSD_Button_Icon_Overlay">
