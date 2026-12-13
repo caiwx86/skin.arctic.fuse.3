@@ -6,24 +6,36 @@
     <controls>
         <control type="group">
             <include>Animation_SlideIn_Dialog</include>
-            <right>145</right>
-            <bottom>260</bottom>
-            <width>760</width>
-            <height>700</height>
+            <right>-40</right>
+            <bottom>220</bottom>
+            <width>960</width>
+            <height>760</height>
+
+            <control type="group">
+                <include content="Part_Background_Blur">
+                    <param name="transparency">true</param>
+                </include>
+                <control type="image">
+                    <texture border="20" colordiffuse="dialog_fg_12">common/dialog.png</texture>
+                </control>
+                <control type="image">
+                    <left>40</left>
+                    <right>40</right>
+                    <height>1</height>
+                    <centerbottom>40</centerbottom>
+                    <texture colordiffuse="dialog_fg_06">common/white.png</texture>
+                </control>
+            </control>
+
+            <include content="Object_MenuHeader">
+                <param name="label">弹幕</param>
+                <param name="icon">special://skin/extras/icons/comments.png</param>
+            </include>
 
             <control type="label">
-                <top>0</top>
-                <width>760</width>
-                <height>44</height>
-                <align>right</align>
-                <aligny>center</aligny>
-                <font>font_head_bold</font>
-                <textcolor>FFFFFFFF</textcolor>
-                <label>弹幕设置</label>
-            </control>
-            <control type="label">
-                <top>42</top>
-                <width>760</width>
+                <top>112</top>
+                <left>40</left>
+                <width>880</width>
                 <height>30</height>
                 <align>right</align>
                 <aligny>center</aligny>
@@ -33,9 +45,10 @@
             </control>
 
             <control type="grouplist" id="8491">
-                <top>78</top>
-                <width>760</width>
-                <height>592</height>
+                <top>150</top>
+                <left>40</left>
+                <width>880</width>
+                <height>600</height>
                 <orientation>vertical</orientation>
                 <align>left</align>
                 <itemgap>0</itemgap>
@@ -43,7 +56,7 @@
                 <onright>noop</onright>
 
                 <control type="button" id="7011">
-                    <width>760</width><height>38</height>
+                    <width>880</width><height>38</height>
                     <align>left</align><textoffsetx>24</textoffsetx>
                     <font>font_main</font><textcolor>B3FFFFFF</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
                     <texturefocus colordiffuse="FFE91E63" border="24">common/box.png</texturefocus>
@@ -52,7 +65,7 @@
                     <onclick>RunScript(service.misaka.danmaku,toggle)</onclick>
                 </control>
                 <control type="button" id="7012">
-                    <width>760</width><height>38</height>
+                    <width>880</width><height>38</height>
                     <align>left</align><textoffsetx>24</textoffsetx>
                     <font>font_main</font><textcolor>B3FFFFFF</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
                     <texturefocus colordiffuse="FFE91E63" border="24">common/box.png</texturefocus>
@@ -61,7 +74,7 @@
                     <onclick>RunScript(service.misaka.danmaku,mode)</onclick>
                 </control>
                 <control type="button" id="7013">
-                    <width>760</width><height>38</height>
+                    <width>880</width><height>38</height>
                     <align>left</align><textoffsetx>24</textoffsetx>
                     <font>font_main</font><textcolor>B3FFFFFF</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
                     <texturefocus colordiffuse="FFE91E63" border="24">common/box.png</texturefocus>
@@ -70,7 +83,7 @@
                     <onclick>RunScript(service.misaka.danmaku,shiftstep,-1)</onclick>
                 </control>
                 <control type="button" id="7014">
-                    <width>760</width><height>38</height>
+                    <width>880</width><height>38</height>
                     <align>left</align><textoffsetx>24</textoffsetx>
                     <font>font_main</font><textcolor>B3FFFFFF</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
                     <texturefocus colordiffuse="FFE91E63" border="24">common/box.png</texturefocus>
@@ -79,7 +92,7 @@
                     <onclick>RunScript(service.misaka.danmaku,shiftstep,1)</onclick>
                 </control>
                 <control type="button" id="7015">
-                    <width>760</width><height>38</height>
+                    <width>880</width><height>38</height>
                     <align>left</align><textoffsetx>24</textoffsetx>
                     <font>font_main</font><textcolor>B3FFFFFF</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
                     <texturefocus colordiffuse="FFE91E63" border="24">common/box.png</texturefocus>
@@ -88,7 +101,7 @@
                     <onclick>RunScript(service.misaka.danmaku,cycleopt,opacity)</onclick>
                 </control>
                 <control type="button" id="7016">
-                    <width>760</width><height>38</height>
+                    <width>880</width><height>38</height>
                     <align>left</align><textoffsetx>24</textoffsetx>
                     <font>font_main</font><textcolor>B3FFFFFF</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
                     <texturefocus colordiffuse="FFE91E63" border="24">common/box.png</texturefocus>
@@ -97,7 +110,7 @@
                     <onclick>RunScript(service.misaka.danmaku,cycleopt,font_px)</onclick>
                 </control>
                 <control type="button" id="7017">
-                    <width>760</width><height>38</height>
+                    <width>880</width><height>38</height>
                     <align>left</align><textoffsetx>24</textoffsetx>
                     <font>font_main</font><textcolor>B3FFFFFF</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
                     <texturefocus colordiffuse="FFE91E63" border="24">common/box.png</texturefocus>
@@ -106,7 +119,7 @@
                     <onclick>RunScript(service.misaka.danmaku,cycleopt,scroll_seconds)</onclick>
                 </control>
                 <control type="button" id="7018">
-                    <width>760</width><height>38</height>
+                    <width>880</width><height>38</height>
                     <align>left</align><textoffsetx>24</textoffsetx>
                     <font>font_main</font><textcolor>B3FFFFFF</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
                     <texturefocus colordiffuse="FFE91E63" border="24">common/box.png</texturefocus>
@@ -115,7 +128,7 @@
                     <onclick>RunScript(service.misaka.danmaku,cycledisplay)</onclick>
                 </control>
                 <control type="button" id="7019">
-                    <width>760</width><height>38</height>
+                    <width>880</width><height>38</height>
                     <align>left</align><textoffsetx>24</textoffsetx>
                     <font>font_main</font><textcolor>B3FFFFFF</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
                     <texturefocus colordiffuse="FFE91E63" border="24">common/box.png</texturefocus>
@@ -124,7 +137,7 @@
                     <onclick>RunScript(service.misaka.danmaku,cycleopt,ch_convert)</onclick>
                 </control>
                 <control type="button" id="7020">
-                    <width>760</width><height>38</height>
+                    <width>880</width><height>38</height>
                     <align>left</align><textoffsetx>24</textoffsetx>
                     <font>font_main</font><textcolor>B3FFFFFF</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
                     <texturefocus colordiffuse="FFE91E63" border="24">common/box.png</texturefocus>
@@ -133,7 +146,7 @@
                     <onclick>RunScript(service.misaka.danmaku,toggleopt,dedupe)</onclick>
                 </control>
                 <control type="button" id="7021">
-                    <width>760</width><height>38</height>
+                    <width>880</width><height>38</height>
                     <align>left</align><textoffsetx>24</textoffsetx>
                     <font>font_main</font><textcolor>B3FFFFFF</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
                     <texturefocus colordiffuse="FFE91E63" border="24">common/box.png</texturefocus>
@@ -142,7 +155,7 @@
                     <onclick>RunScript(service.misaka.danmaku,panel)</onclick>
                 </control>
                 <control type="button" id="7022">
-                    <width>760</width><height>38</height>
+                    <width>880</width><height>38</height>
                     <align>left</align><textoffsetx>24</textoffsetx>
                     <font>font_main</font><textcolor>B3FFFFFF</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
                     <texturefocus colordiffuse="FFE91E63" border="24">common/box.png</texturefocus>
@@ -151,7 +164,7 @@
                     <onclick>RunScript(service.misaka.danmaku,list)</onclick>
                 </control>
                 <control type="button" id="7023">
-                    <width>760</width><height>38</height>
+                    <width>880</width><height>38</height>
                     <align>left</align><textoffsetx>24</textoffsetx>
                     <font>font_main</font><textcolor>B3FFFFFF</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
                     <texturefocus colordiffuse="FFE91E63" border="24">common/box.png</texturefocus>
@@ -160,7 +173,7 @@
                     <onclick>RunScript(service.misaka.danmaku,refresh)</onclick>
                 </control>
                 <control type="button" id="7024">
-                    <width>760</width><height>38</height>
+                    <width>880</width><height>38</height>
                     <align>left</align><textoffsetx>24</textoffsetx>
                     <font>font_main</font><textcolor>B3FFFFFF</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
                     <texturefocus colordiffuse="FFE91E63" border="24">common/box.png</texturefocus>
@@ -169,7 +182,7 @@
                     <onclick>RunScript(service.misaka.danmaku,settings)</onclick>
                 </control>
                 <control type="button" id="7025">
-                    <width>760</width><height>38</height>
+                    <width>880</width><height>38</height>
                     <align>left</align><textoffsetx>24</textoffsetx>
                     <font>font_main</font><textcolor>B3FFFFFF</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
                     <texturefocus colordiffuse="FFE91E63" border="24">common/box.png</texturefocus>
@@ -179,16 +192,6 @@
                 </control>
             </control>
 
-            <control type="label">
-                <top>674</top>
-                <width>760</width>
-                <height>26</height>
-                <align>right</align>
-                <aligny>center</aligny>
-                <font>font_main</font>
-                <textcolor>66FFFFFF</textcolor>
-                <label>▲▼ 选择 · OK 调整/执行 · Back 关闭</label>
-            </control>
         </control>
     </controls>
 </window>

@@ -122,7 +122,8 @@
                             <visible>System.AddonIsEnabled(service.misaka.danmaku) + !VideoPlayer.Content(livetv)</visible>
                             <onleft>6004</onleft>
                             <onright>6005</onright>
-                            <onup>noop</onup>
+                            <onup>ActivateWindow(1162)</onup>
+                            <onfocus>ActivateWindow(1162)</onfocus>
                             <onclick>CancelAlarm(osd_timeout,true)</onclick>
                             <onclick>ActivateWindow(1162)</onclick>
                         </control>
