@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window type="dialog" id="1162">
+    <defaultcontrol always="true">7011</defaultcontrol>
+    <onload>CancelAlarm(osd_timeout,true)</onload>
+    <controls>
+        <control type="group">
+            <include>Animation_SlideIn_Dialog</include>
+            <right>145</right>
+            <bottom>260</bottom>
+            <width>760</width>
+            <height>700</height>
+
+            <control type="label">
+                <top>0</top>
+                <width>760</width>
+                <height>44</height>
+                <align>right</align>
+                <aligny>center</aligny>
+                <font>font_head_bold</font>
+                <textcolor>FFFFFFFF</textcolor>
+                <label>弹幕设置</label>
+            </control>
+            <control type="label">
+                <top>42</top>
+                <width>760</width>
+                <height>30</height>
+                <align>right</align>
+                <aligny>center</aligny>
+                <font>font_main</font>
+                <textcolor>B3FFFFFF</textcolor>
+                <label>$INFO[Window(10000).Property(misaka.status)] · $INFO[Window(10000).Property(misaka.count_text)] 条 · 服务端 $INFO[Window(10000).Property(misaka.server)]</label>
+            </control>
+
+            <control type="grouplist" id="8491">
+                <top>78</top>
+                <width>760</width>
+                <height>592</height>
+                <orientation>vertical</orientation>
+                <align>left</align>
+                <itemgap>0</itemgap>
+                <onleft>noop</onleft>
+                <onright>noop</onright>
+
+                <control type="button" id="7011">
+                    <width>760</width><height>38</height>
+                    <align>left</align><textoffsetx>24</textoffsetx>
+                    <font>font_main</font><textcolor>B3FFFFFF</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
+                    <texturefocus colordiffuse="FFE91E63" border="24">common/box.png</texturefocus>
+                    <texturenofocus />
+                    <label>弹幕开关    $INFO[Window(10000).Property(misaka.enabled_text)]</label>
+                    <onclick>RunScript(service.misaka.danmaku,toggle)</onclick>
+                </control>
+                <control type="button" id="7012">
+                    <width>760</width><height>38</height>
+                    <align>left</align><textoffsetx>24</textoffsetx>
+                    <font>font_main</font><textcolor>B3FFFFFF</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
+                    <texturefocus colordiffuse="FFE91E63" border="24">common/box.png</texturefocus>
+                    <texturenofocus />
+                    <label>渲染方式    $INFO[Window(10000).Property(misaka.render_text)]</label>
+                    <onclick>RunScript(service.misaka.danmaku,mode)</onclick>
+                </control>
+                <control type="button" id="7013">
+                    <width>760</width><height>38</height>
+                    <align>left</align><textoffsetx>24</textoffsetx>
+                    <font>font_main</font><textcolor>B3FFFFFF</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
+                    <texturefocus colordiffuse="FFE91E63" border="24">common/box.png</texturefocus>
+                    <texturenofocus />
+                    <label>弹幕提前    $INFO[Window(10000).Property(misaka.offset_text)]</label>
+                    <onclick>RunScript(service.misaka.danmaku,shiftstep,-1)</onclick>
+                </control>
+                <control type="button" id="7014">
+                    <width>760</width><height>38</height>
+                    <align>left</align><textoffsetx>24</textoffsetx>
+                    <font>font_main</font><textcolor>B3FFFFFF</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
+                    <texturefocus colordiffuse="FFE91E63" border="24">common/box.png</texturefocus>
+                    <texturenofocus />
+                    <label>弹幕延后    $INFO[Window(10000).Property(misaka.offset_text)]</label>
+                    <onclick>RunScript(service.misaka.danmaku,shiftstep,1)</onclick>
+                </control>
+                <control type="button" id="7015">
+                    <width>760</width><height>38</height>
+                    <align>left</align><textoffsetx>24</textoffsetx>
+                    <font>font_main</font><textcolor>B3FFFFFF</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
+                    <texturefocus colordiffuse="FFE91E63" border="24">common/box.png</texturefocus>
+                    <texturenofocus />
+                    <label>透明度      $INFO[Window(10000).Property(misaka.opacity)]%</label>
+                    <onclick>RunScript(service.misaka.danmaku,cycleopt,opacity)</onclick>
+                </control>
+                <control type="button" id="7016">
+                    <width>760</width><height>38</height>
+                    <align>left</align><textoffsetx>24</textoffsetx>
+                    <font>font_main</font><textcolor>B3FFFFFF</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
+                    <texturefocus colordiffuse="FFE91E63" border="24">common/box.png</texturefocus>
+                    <texturenofocus />
+                    <label>字号        $INFO[Window(10000).Property(misaka.font_px)]</label>
+                    <onclick>RunScript(service.misaka.danmaku,cycleopt,font_px)</onclick>
+                </control>
+                <control type="button" id="7017">
+                    <width>760</width><height>38</height>
+                    <align>left</align><textoffsetx>24</textoffsetx>
+                    <font>font_main</font><textcolor>B3FFFFFF</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
+                    <texturefocus colordiffuse="FFE91E63" border="24">common/box.png</texturefocus>
+                    <texturenofocus />
+                    <label>滚动速度    $INFO[Window(10000).Property(misaka.scroll_seconds)]s</label>
+                    <onclick>RunScript(service.misaka.danmaku,cycleopt,scroll_seconds)</onclick>
+                </control>
+                <control type="button" id="7018">
+                    <width>760</width><height>38</height>
+                    <align>left</align><textoffsetx>24</textoffsetx>
+                    <font>font_main</font><textcolor>B3FFFFFF</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
+                    <texturefocus colordiffuse="FFE91E63" border="24">common/box.png</texturefocus>
+                    <texturenofocus />
+                    <label>显示类型    $INFO[Window(10000).Property(misaka.display_text)]</label>
+                    <onclick>RunScript(service.misaka.danmaku,cycledisplay)</onclick>
+                </control>
+                <control type="button" id="7019">
+                    <width>760</width><height>38</height>
+                    <align>left</align><textoffsetx>24</textoffsetx>
+                    <font>font_main</font><textcolor>B3FFFFFF</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
+                    <texturefocus colordiffuse="FFE91E63" border="24">common/box.png</texturefocus>
+                    <texturenofocus />
+                    <label>简繁转换    $INFO[Window(10000).Property(misaka.ch_text)]</label>
+                    <onclick>RunScript(service.misaka.danmaku,cycleopt,ch_convert)</onclick>
+                </control>
+                <control type="button" id="7020">
+                    <width>760</width><height>38</height>
+                    <align>left</align><textoffsetx>24</textoffsetx>
+                    <font>font_main</font><textcolor>B3FFFFFF</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
+                    <texturefocus colordiffuse="FFE91E63" border="24">common/box.png</texturefocus>
+                    <texturenofocus />
+                    <label>刷屏去重    $INFO[Window(10000).Property(misaka.dedupe_text)]</label>
+                    <onclick>RunScript(service.misaka.danmaku,toggleopt,dedupe)</onclick>
+                </control>
+                <control type="button" id="7021">
+                    <width>760</width><height>38</height>
+                    <align>left</align><textoffsetx>24</textoffsetx>
+                    <font>font_main</font><textcolor>B3FFFFFF</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
+                    <texturefocus colordiffuse="FFE91E63" border="24">common/box.png</texturefocus>
+                    <texturenofocus />
+                    <label>搜索 / 匹配候选</label>
+                    <onclick>RunScript(service.misaka.danmaku,panel)</onclick>
+                </control>
+                <control type="button" id="7022">
+                    <width>760</width><height>38</height>
+                    <align>left</align><textoffsetx>24</textoffsetx>
+                    <font>font_main</font><textcolor>B3FFFFFF</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
+                    <texturefocus colordiffuse="FFE91E63" border="24">common/box.png</texturefocus>
+                    <texturenofocus />
+                    <label>弹幕列表</label>
+                    <onclick>RunScript(service.misaka.danmaku,list)</onclick>
+                </control>
+                <control type="button" id="7023">
+                    <width>760</width><height>38</height>
+                    <align>left</align><textoffsetx>24</textoffsetx>
+                    <font>font_main</font><textcolor>B3FFFFFF</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
+                    <texturefocus colordiffuse="FFE91E63" border="24">common/box.png</texturefocus>
+                    <texturenofocus />
+                    <label>刷新弹幕</label>
+                    <onclick>RunScript(service.misaka.danmaku,refresh)</onclick>
+                </control>
+                <control type="button" id="7024">
+                    <width>760</width><height>38</height>
+                    <align>left</align><textoffsetx>24</textoffsetx>
+                    <font>font_main</font><textcolor>B3FFFFFF</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
+                    <texturefocus colordiffuse="FFE91E63" border="24">common/box.png</texturefocus>
+                    <texturenofocus />
+                    <label>完整设置</label>
+                    <onclick>RunScript(service.misaka.danmaku,settings)</onclick>
+                </control>
+                <control type="button" id="7025">
+                    <width>760</width><height>38</height>
+                    <align>left</align><textoffsetx>24</textoffsetx>
+                    <font>font_main</font><textcolor>B3FFFFFF</textcolor><focusedcolor>FFFFFFFF</focusedcolor>
+                    <texturefocus colordiffuse="FFE91E63" border="24">common/box.png</texturefocus>
+                    <texturenofocus />
+                    <label>关闭</label>
+                    <onclick>Close</onclick>
+                </control>
+            </control>
+
+            <control type="label">
+                <top>674</top>
+                <width>760</width>
+                <height>26</height>
+                <align>right</align>
+                <aligny>center</aligny>
+                <font>font_main</font>
+                <textcolor>66FFFFFF</textcolor>
+                <label>▲▼ 选择 · OK 调整/执行 · Back 关闭</label>
+            </control>
+        </control>
+    </controls>
+</window>
