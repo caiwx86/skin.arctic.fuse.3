@@ -5,6 +5,8 @@
     <onunload condition="Player.HasVideo">ActivateWindow(VideoOSD)</onunload>
     <controls>
         <control type="group">
+            <left>view_pad</left>
+            <right>view_pad</right>
             <visible>!Window.IsActive(DialogPlayerProcessInfo.xml)</visible>
             <include content="OSD_Danmaku_Row">
                 <param name="id">8491</param>

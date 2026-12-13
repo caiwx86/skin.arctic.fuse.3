@@ -122,8 +122,8 @@
                             <visible>System.AddonIsEnabled(service.misaka.danmaku) + !VideoPlayer.Content(livetv)</visible>
                             <onleft>6004</onleft>
                             <onright>6005</onright>
-                            <onup>ActivateWindow(1162)</onup>
-                            <onfocus>ActivateWindow(1162)</onfocus>
+                            <onup>RunScript(service.misaka.danmaku,focusdanmaku)</onup>
+                            <onfocus>RunScript(service.misaka.danmaku,focusdanmaku)</onfocus>
                             <onclick>CancelAlarm(osd_timeout,true)</onclick>
                             <onclick>ActivateWindow(1162)</onclick>
                         </control>
@@ -137,11 +137,11 @@
                         <!-- Button 5 -->
                         <control type="button" id="6005">
                             <include>Defs_OSD_Button</include>
+                            <onleft>6011</onleft>
                             <onup>ActivateWindow(1145)</onup>
                             <onfocus>ActivateWindow(1145)</onfocus>
                             <onclick>$VAR[Action_OSD_WikiInfo]</onclick>
-                            <onleft>6004</onleft>
-                            </control>
+                        </control>
                         <include content="OSD_Button_Icon_Overlay">
                             <param name="icon">special://skin/extras/icons/info2.png</param>
                             <param name="id">6005</param>
