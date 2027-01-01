@@ -570,6 +570,11 @@
         <param name="service">ListItem</param>
         <param name="wrapmultiline">true</param>
         <param name="croplogo">Window.Property(TMDbHelper.ListItem.CropImage)</param>
+        <!-- Show the playing media's TMDbHelper.Player.clearlogo. Only callers that really bind
+             to the player (video/music OSD) should enable this; panel users (home spotlight,
+             wall/list info panels) must show the focused item instead, otherwise the playing
+             show's logo bleeds through whenever something plays in the background. -->
+        <param name="show_player_logo">false</param>
         <definition>
             <control type="group">
                 <left>$PARAM[left]</left>
@@ -587,7 +592,7 @@
                     <aspectratio align="left" aligny="center">keep</aspectratio>
                     <fadetime>0</fadetime>
                     <texture>$INFO[Window(Home).Property(TMDbHelper.Player.clearlogo)]</texture>
-                    <visible>!String.IsEmpty(Window(Home).Property(TMDbHelper.Player.clearlogo))</visible>
+                    <visible>!String.IsEmpty(Window(Home).Property(TMDbHelper.Player.clearlogo)) + !String.IsEmpty($PARAM[show_player_logo])</visible>
                 </control>
                 <control type="image">
                     <height>info_title_logo_h</height>
