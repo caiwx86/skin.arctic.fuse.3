@@ -97,6 +97,7 @@
                         <onfocus>ClearProperty(TMDbHelper.WidgetContainer)</onfocus>
                         <onfocus>ClearProperty(Background.ShowOverlay,Home)</onfocus>
                         <onfocus>ClearProperty(InfoPanel.FullSwitch,Home)</onfocus>
+                        <onfocus condition="System.HasAddon(script.arcticfuse.focus)">RunScript(script.arcticfuse.focus,list,$PARAM[id])</onfocus>
 
                         <include content="Object_HitRect">
                             <param name="x">view_pad</param>
